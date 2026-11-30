@@ -89,7 +89,9 @@
   "wise",
   "wppmedia",
   "via",
-  "payuk"
+  "payuk",
+  "butternutbox",
+  "oodlefinance"
  ],
  "ashby": [
   "Abound",
@@ -138,7 +140,10 @@
   "beamery",
   "teya",
   "moss",
-  "airwallex"
+  "airwallex",
+  "cint",
+  "refractal",
+  "edited"
  ],
  "lever": [
   "analyticpartners",
@@ -175,7 +180,9 @@
   "uncapped",
   "vortexa",
   "warden-ai",
-  "infosys-consulting-europe"
+  "infosys-consulting-europe",
+  "prevail",
+  "ripjar"
  ],
  "smartrecruiters": [
   "Checkoutcom1",
@@ -190,7 +197,9 @@
   "asos",
   "wise",
   "qima",
-  "SyngentaGroup"
+  "SyngentaGroup",
+  "entain",
+  "sportradar"
  ],
  "pinpoint": [
   "accenture",
@@ -204,7 +213,9 @@
   "stint",
   "surgohealth",
   "systematica",
-  "dogstrust"
+  "dogstrust",
+  "transferroom",
+  "ravelin"
  ],
  "recruitee": [
   "cityscience"
@@ -381,7 +392,21 @@
   "axle-energy": "Axle Energy",
   "SyngentaGroup": "Syngenta",
   "dogstrust": "Dogs Trust",
-  "payuk": "Pay.UK"
+  "payuk": "Pay.UK",
+  "butternutbox": "Butternut Box",
+  "oodlefinance": "Oodle Car Finance",
+  "argusmedia": "Argus Media",
+  "tailscom": "Tails.com",
+  "volter-demo": "Volter",
+  "cint": "Cint",
+  "refractal": "Refractal",
+  "edited": "EDITED",
+  "entain": "Entain",
+  "sportradar": "Sportradar",
+  "prevail": "Prevail Partners",
+  "ripjar": "Ripjar",
+  "transferroom": "TransferRoom",
+  "ravelin": "Ravelin"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
@@ -418,7 +443,10 @@
  "teamtailor": [
   "bluelightcard",
   "mypos",
-  "yonder"
+  "yonder",
+  "argusmedia",
+  "tailscom",
+  "volter-demo"
  ],
  "oraclehcm": {
   "_doc": "Oracle HCM Cloud career sites: host + siteNumber; refresh_roles.py queries the public recruitingCEJobRequisitions finder (keyword, paged).",
@@ -429,11 +457,17 @@
   "BNY": {
    "host": "eofe.fa.us2.oraclecloud.com",
    "site": "CX_1001"
+  },
+  "Sainsbury's": {
+   "host": "hdhe.fa.em3.oraclecloud.com",
+   "site": "CX"
   }
  },
  "successfactors": {
   "_doc": "SAP SuccessFactors career sites (base URL); refresh_roles.py parses the server-rendered /search/?q= page.",
-  "Fitch Group": "https://careers.fitch.group"
+  "Fitch Group": "https://careers.fitch.group",
+  "Perrigo": "https://careers.perrigo.com",
+  "Capgemini": "https://careers.capgemini.com"
  },
  "apple": {
   "_doc": "jobs.apple.com search API with the GBR location filter.",
