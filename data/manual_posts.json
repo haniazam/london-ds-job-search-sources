@@ -2,13 +2,6 @@
  "_doc": "Individual postings on sites the refresh has no API handler for (LinkedIn, employer career sites). Each is re-verified on every refresh by GET + <title> (a dead post returns 200 with a generic title). Add a post here only with its unique posting URL; remove it when the refresh reports it closed.",
  "posts": [
   {
-   "company": "LSEG",
-   "title": "Director, Data Science (AI)",
-   "location": "London",
-   "url": "https://uk.linkedin.com/jobs/view/director-data-science-ai-at-lseg-4370694844",
-   "comp": "~£120k–£160k (est.)"
-  },
-  {
    "company": "QuantumBlack (McKinsey)",
    "title": "Data Scientist - Scientific AI",
    "location": "London",
@@ -235,12 +228,6 @@
    "title": "Data Scientist - QuantumBlack, AI by McKinsey",
    "location": "London",
    "url": "https://uk.linkedin.com/jobs/view/data-scientist-quantumblack-ai-by-mckinsey-at-quantumblack-ai-by-mckinsey-4485226052"
-  },
-  {
-   "company": "Compare the Market",
-   "title": "Staff Data Scientist",
-   "location": "London",
-   "url": "https://uk.linkedin.com/jobs/view/staff-data-scientist-at-compare-the-market-4492035961"
   },
   {
    "company": "Gamingtec",
