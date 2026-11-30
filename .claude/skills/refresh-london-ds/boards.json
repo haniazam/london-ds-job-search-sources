@@ -219,8 +219,7 @@
   "systematica",
   "dogstrust",
   "ravelin",
-  "youlend",
-  "transferroom"
+  "youlend"
  ],
  "recruitee": [
   "cityscience"
@@ -415,7 +414,6 @@
   "ravelin": "Ravelin Technology",
   "youlend": "YouLend",
   "ripjar": "Ripjar",
-  "transferroom": "TransferRoom",
   "butternutbox": "Butternut Box",
   "tailscom": "Tails.com",
   "volter-demo": "Volter",

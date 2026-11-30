@@ -27,7 +27,7 @@
   "greenhouse": {
    "acuity-insights": "Acuity Insights (Canada), not Acuity Analytics — 10 Oct 2026",
    "haven": "Haven Interactive Studios (Montreal games studio), not the London Haven DS employer — 19 Oct 2026",
-   "capgeminideutschlandgmbh": "Capgemini Deutschland GmbH board: 128 postings, all German cities, no UK role — the London Capgemini DS post is not on it — 27 Nov 2026",
+   "capgeminideutschlandgmbh": "Capgemini Deutschland GmbH board: 128 German-only postings, 0 UK — 30 Nov 2026",
    "archer56": "Archer Aviation (San Jose eVTOL; 2 Hampshire posts), not Archer IRM whose 'Senior Specialist, Data Scientist' is the London lead — 30 Nov 2026",
    "digitalfuturesacademy": "Digital Futures Academy board has 0 jobs — nothing to verify as UK DS — 30 Nov 2026",
    "orbisk": "Orbisk (Dutch food-waste startup, Amsterdam/Randstad only), not Orbis Group London — 30 Nov 2026"
@@ -36,10 +36,11 @@
    "mpower": "mPower: US-only Lever board, not a London employer — 13 Oct 2026"
   },
   "workday": {
-   "icon": "ICON Strategic Solutions (CRO staffing arm): lead was Reading not London, and search resolved to a Clinical Data Manager post — 26 Nov 2026"
+   "icon": "ICON Strategic Solutions (CRO staffing arm): lead was Reading not London, and search resolved to a Clinical Data Manager post — 26 Nov 2026; re-proposed 30 Nov, only Senior DS post is Reading/Dublin"
   },
   "pinpoint": {
-   "ipsos": "Ipsos UK Pinpoint board has 0 postings — nothing to verify as UK DS — 30 Nov 2026"
+   "ipsos": "Ipsos UK Pinpoint board has 0 postings — nothing to verify as UK DS — 30 Nov 2026",
+   "transferroom": "Pinpoint stub board holding only demo postings (Head of DEI / Customer Service Rep), no DS or real UK role — 30 Nov 2026"
   }
  },
  "patterns": {
