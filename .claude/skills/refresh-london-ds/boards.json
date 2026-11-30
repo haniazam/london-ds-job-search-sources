@@ -90,7 +90,8 @@
   "winton",
   "wise",
   "wppmedia",
-  "oodlefinance"
+  "oodlefinance",
+  "butternutbox"
  ],
  "ashby": [
   "Abound",
@@ -144,7 +145,8 @@
   "wayve",
   "xyz-reality",
   "zego",
-  "zilch"
+  "zilch",
+  "cint"
  ],
  "lever": [
   "analyticpartners",
@@ -183,7 +185,8 @@
   "ripjar",
   "uncapped",
   "vortexa",
-  "warden-ai"
+  "warden-ai",
+  "prevail"
  ],
  "smartrecruiters": [
   "Checkoutcom1",
@@ -412,7 +415,12 @@
   "ravelin": "Ravelin Technology",
   "youlend": "YouLend",
   "ripjar": "Ripjar",
-  "transferroom": "TransferRoom"
+  "transferroom": "TransferRoom",
+  "butternutbox": "Butternut Box",
+  "tailscom": "Tails.com",
+  "volter-demo": "Volter",
+  "cint": "Cint",
+  "prevail": "Prevail Partners"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
@@ -451,7 +459,9 @@
   "mypos",
   "yonder",
   "argusmedia",
-  "labgenius"
+  "labgenius",
+  "tailscom",
+  "volter-demo"
  ],
  "oraclehcm": {
   "_doc": "Oracle HCM Cloud career sites: host + siteNumber; refresh_roles.py queries the public recruitingCEJobRequisitions finder (keyword, paged).",
@@ -470,11 +480,17 @@
   "Ipsos": {
    "host": "ecqf.fa.em2.oraclecloud.com",
    "site": "IpsosCareers"
+  },
+  "Sainsbury's": {
+   "host": "hdhe.fa.em3.oraclecloud.com",
+   "site": "CX"
   }
  },
  "successfactors": {
   "_doc": "SAP SuccessFactors career sites (base URL); refresh_roles.py parses the server-rendered /search/?q= page.",
-  "Fitch Group": "https://careers.fitch.group"
+  "Fitch Group": "https://careers.fitch.group",
+  "Perrigo": "https://careers.perrigo.com",
+  "Capgemini": "https://careers.capgemini.com"
  },
  "apple": {
   "_doc": "jobs.apple.com search API with the GBR location filter.",
