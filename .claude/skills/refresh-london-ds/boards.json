@@ -255,7 +255,8 @@
   "AIG": "https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/aig/jobs",
   "AEGIS London": "https://aegislondon.wd3.myworkdayjobs.com/wday/cxs/aegislondon/Careers/jobs",
   "Cisco": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs",
-  "Ryan Specialty": "https://ryansg.wd5.myworkdayjobs.com/wday/cxs/ryansg/Ryan_Specialty_Career_Site/jobs"
+  "Ryan Specialty": "https://ryansg.wd5.myworkdayjobs.com/wday/cxs/ryansg/Ryan_Specialty_Career_Site/jobs",
+  "Just Eat Takeaway.com": "https://justeat.wd3.myworkdayjobs.com/wday/cxs/justeat/justeat_careers/jobs"
  },
  "recruiters_exclude": [
   "jobgether",
@@ -387,7 +388,7 @@
   "trgscreen": "TRG Screen",
   "accenture": "Accenture",
   "warden-ai": "Warden AI",
-  "dept": "DEPT®",
+  "dept": "DEPT\u00ae",
   "beamery": "Beamery",
   "teya": "Teya",
   "infosys-consulting-europe": "Infosys Consulting",
