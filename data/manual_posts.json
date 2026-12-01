@@ -1,25 +1,245 @@
 {
  "_doc": "Individual postings on sites the refresh has no API handler for (LinkedIn, employer career sites). Each is re-verified on every refresh by GET + <title> (a dead post returns 200 with a generic title). Add a post here only with its unique posting URL; remove it when the refresh reports it closed.",
  "posts": [
-  {"company": "LSEG", "title": "Director, Data Science (AI)", "location": "London", "url": "https://uk.linkedin.com/jobs/view/director-data-science-ai-at-lseg-4370694844", "comp": "~£120k–£160k (est.)"},
-  {"company": "QuantumBlack (McKinsey)", "title": "Data Scientist - Scientific AI", "location": "London", "url": "https://uk.linkedin.com/jobs/view/data-scientist-scientific-ai-at-mckinsey-company-4417348103", "comp": "up to £120k (posted)"},
-  {"company": "QuantumBlack (McKinsey)", "title": "Data Scientist I - QuantumBlack, AI by McKinsey", "location": "London", "url": "https://uk.linkedin.com/jobs/view/data-scientist-i-quantumblack-ai-by-mckinsey-at-quantumblack-ai-by-mckinsey-4318542313", "comp": "£66k–£124k (sourced: Levels.fyi QuantumBlack Data Scientist London median £66.1k, UK top £123.7k; Indeed London avg £69.1k)"},
-  {"company": "Wise", "title": "Senior Data Science Lead - AML Risk", "location": "London", "url": "https://uk.linkedin.com/jobs/view/data-science-lead-aml-risk-at-wise-4382212311", "comp": "£118.5k–£164k (posted: Wise SmartRecruiters posting Job Ad Salary Range £118,500-£164,000 base, same role on Wise's own board)"},
-  {"company": "Bauer Media", "title": "Senior Data Scientist", "location": "London", "url": "https://jobs.bauermedia.com/job/London-Senior-Data-Scientist-NW1-2PL/1365030955/", "comp": ""},
-  {"company": "Disney", "title": "Senior Data Scientist", "location": "London", "url": "https://www.disneycareers.com/en/job/london/senior-data-scientist/391/100292216832", "comp": ""},
-  {"company": "TikTok", "title": "Data Scientist - TikTok PGC (London)", "location": "London", "url": "https://careers.tiktok.com/position/7630970989129517317/detail", "comp": "£70k–£100k (sourced: Glassdoor range on this TikTok PGC Data Scientist listing; Indeed UK TikTok Data Scientist avg £96.5k, 3 salaries)"},
-  {"company": "SEGA Europe", "title": "Senior Data Scientist", "location": "London", "url": "https://careers.sega.co.uk/vacancies/senior-data-scientist"},
-  {"company": "Stantec", "title": "Principal Data Scientist - Water Sector", "location": "London / High Wycombe / Reading / Brighton", "url": "https://careers-uk-ireland.stantec.com/vacancies/8744/principal-data-scientist--water-sector.html"},
-  {"company": "Sagacity", "title": "Data Scientist", "location": "London", "url": "https://uk.linkedin.com/jobs/view/data-scientist-at-sagacity-4474777395"},
-  {"company": "Raylo", "title": "Lead Data Scientist", "location": "London", "url": "https://uk.linkedin.com/jobs/view/lead-data-scientist-at-raylo-4467552443"},
-  {"company": "UBS", "title": "Data Scientist, Investment Bank", "location": "London", "url": "https://uk.linkedin.com/jobs/view/data-scientist-investment-bank-at-ubs-4476811710"},
-  {"company": "G MASS", "title": "Senior Data Scientist (FP&A) (Full-time)", "location": "London, England, United Kingdom", "url": "https://jobs.workable.com/view/ohwcvv6goDbYCPkPZrzzme/hybrid-senior-data-scientist-(fp%26a)-(full-time)-in-london-at-g-mass"},
-  {"company": "Informed Solutions", "title": "Senior Data Scientist", "location": "London, England, United Kingdom", "url": "https://jobs.workable.com/view/5gYBs9giwGVWCQSmN5LK8Z/hybrid-senior-data-scientist-in-london-at-informed-solutions"},
-  {"company": "Solirius Reply", "title": "Senior Data Scientist", "location": "London, England, United Kingdom", "url": "https://jobs.workable.com/view/ddWVsqjxCzJMmCTzKopeYN/hybrid-senior-data-scientist-in-london-at-solirius-reply"},
-  {"company": "Adzuna", "title": "Data Scientist - AI & Innovation Team", "location": "Fulham, United Kingdom", "url": "https://jobs.workable.com/view/pgzFaqyLqbSTdQre5TucbZ/hybrid-data-scientist---ai-%26-innovation-team-in-fulham-at-adzuna"},
-  {"company": "Coefficient", "title": "Data Scientist", "location": "London, England, United Kingdom", "url": "https://jobs.workable.com/view/g4xqJ3PSJTHZFwzB3BHruF/hybrid-data-scientist-in-london-at-coefficient"},
-  {"company": "LoopMe", "title": "AVP Data Science", "location": "London, England, United Kingdom", "url": "https://jobs.workable.com/view/buR4Lnw2mkUTiZ8HdmjWdC/hybrid-avp-data-science-in-london-at-loopme"},
-  {"company": "MAGIC", "title": "AI/Data Scientist", "location": "London, England, United Kingdom", "url": "https://jobs.workable.com/view/uesQgBKCiSamV3Pw6GKPcZ/hybrid-ai%2Fdata-scientist-in-london-at-magic"},
-  {"company": "Kroo Bank", "title": "Data Scientist", "location": "London, England, United Kingdom", "url": "https://jobs.workable.com/view/55w33hEwXngdLfWoaCcw8h/hybrid-data-scientist-in-london-at-kroo-bank-ltd"}
+  {
+   "company": "QuantumBlack (McKinsey)",
+   "title": "Data Scientist - Scientific AI",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-scientific-ai-at-mckinsey-company-4417348103",
+   "comp": "up to £120k (posted)"
+  },
+  {
+   "company": "QuantumBlack (McKinsey)",
+   "title": "Data Scientist I - QuantumBlack, AI by McKinsey",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-i-quantumblack-ai-by-mckinsey-at-quantumblack-ai-by-mckinsey-4318542313",
+   "comp": "£66k–£124k (sourced: Levels.fyi QuantumBlack Data Scientist London median £66.1k, UK top £123.7k; Indeed London avg £69.1k)"
+  },
+  {
+   "company": "Bauer Media",
+   "title": "Senior Data Scientist",
+   "location": "London",
+   "url": "https://jobs.bauermedia.com/job/London-Senior-Data-Scientist-NW1-2PL/1365030955/",
+   "comp": ""
+  },
+  {
+   "company": "Disney",
+   "title": "Senior Data Scientist",
+   "location": "London",
+   "url": "https://www.disneycareers.com/en/job/london/senior-data-scientist/391/100292216832",
+   "comp": ""
+  },
+  {
+   "company": "TikTok",
+   "title": "Data Scientist - TikTok PGC (London)",
+   "location": "London",
+   "url": "https://careers.tiktok.com/position/7630970989129517317/detail",
+   "comp": "£70k–£100k (sourced: Glassdoor range on this TikTok PGC Data Scientist listing; Indeed UK TikTok Data Scientist avg £96.5k, 3 salaries)"
+  },
+  {
+   "company": "SEGA Europe",
+   "title": "Senior Data Scientist",
+   "location": "London",
+   "url": "https://careers.sega.co.uk/vacancies/senior-data-scientist"
+  },
+  {
+   "company": "Stantec",
+   "title": "Principal Data Scientist - Water Sector",
+   "location": "London / High Wycombe / Reading / Brighton",
+   "url": "https://careers-uk-ireland.stantec.com/vacancies/8744/principal-data-scientist--water-sector.html"
+  },
+  {
+   "company": "Sagacity",
+   "title": "Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-at-sagacity-4474777395"
+  },
+  {
+   "company": "Raylo",
+   "title": "Lead Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/lead-data-scientist-at-raylo-4467552443"
+  },
+  {
+   "company": "UBS",
+   "title": "Data Scientist, Investment Bank",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-investment-bank-at-ubs-4476811710"
+  },
+  {
+   "company": "G MASS",
+   "title": "Senior Data Scientist (FP&A) (Full-time)",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.workable.com/view/ohwcvv6goDbYCPkPZrzzme/hybrid-senior-data-scientist-(fp%26a)-(full-time)-in-london-at-g-mass"
+  },
+  {
+   "company": "Informed Solutions",
+   "title": "Senior Data Scientist",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.workable.com/view/5gYBs9giwGVWCQSmN5LK8Z/hybrid-senior-data-scientist-in-london-at-informed-solutions"
+  },
+  {
+   "company": "Solirius Reply",
+   "title": "Senior Data Scientist",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.workable.com/view/ddWVsqjxCzJMmCTzKopeYN/hybrid-senior-data-scientist-in-london-at-solirius-reply"
+  },
+  {
+   "company": "Adzuna",
+   "title": "Data Scientist - AI & Innovation Team",
+   "location": "Fulham, United Kingdom",
+   "url": "https://jobs.workable.com/view/pgzFaqyLqbSTdQre5TucbZ/hybrid-data-scientist---ai-%26-innovation-team-in-fulham-at-adzuna"
+  },
+  {
+   "company": "Coefficient",
+   "title": "Data Scientist",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.workable.com/view/g4xqJ3PSJTHZFwzB3BHruF/hybrid-data-scientist-in-london-at-coefficient"
+  },
+  {
+   "company": "LoopMe",
+   "title": "AVP Data Science",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.workable.com/view/buR4Lnw2mkUTiZ8HdmjWdC/hybrid-avp-data-science-in-london-at-loopme"
+  },
+  {
+   "company": "MAGIC",
+   "title": "AI/Data Scientist",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.workable.com/view/uesQgBKCiSamV3Pw6GKPcZ/hybrid-ai%2Fdata-scientist-in-london-at-magic"
+  },
+  {
+   "company": "Kroo Bank",
+   "title": "Data Scientist",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.workable.com/view/55w33hEwXngdLfWoaCcw8h/hybrid-data-scientist-in-london-at-kroo-bank-ltd"
+  },
+  {
+   "company": "CEERISK Consulting",
+   "title": "Data Scientist",
+   "location": "Kingston upon Thames (Greater London)",
+   "url": "https://www.ceerisk.com/site/careers/data-scientist-london"
+  },
+  {
+   "company": "Daintta",
+   "title": "Data Scientist",
+   "location": "London",
+   "url": "https://daintta-ltd.breezy.hr/p/691025d4e0be01-data-scientist"
+  },
+  {
+   "company": "Daintta",
+   "title": "Data Scientist Analyst",
+   "location": "London",
+   "url": "https://daintta-ltd.breezy.hr/p/9359072f9f7d01-data-scientist-analyst"
+  },
+  {
+   "company": "Muzz",
+   "title": "Senior Data Scientist",
+   "location": "London (hybrid, 2 days in office)",
+   "url": "https://muzz.com/gb/en/careers/data-scientist/"
+  },
+  {
+   "company": "Muzz",
+   "title": "Marketing Data Scientist",
+   "location": "London (hybrid, 2 days in office)",
+   "url": "https://muzz.com/gb/en/careers/marketing-data-scientist/"
+  },
+  {
+   "company": "Standard Chartered",
+   "title": "Director, OTCR, Data Scientist",
+   "location": "London",
+   "url": "https://jobs.standardchartered.com/job/London-Director,-OTCR,-Data-Scientist/64997-en_GB/"
+  },
+  {
+   "company": "Institute for Government",
+   "title": "Data Scientist",
+   "location": "London",
+   "url": "https://www.instituteforgovernment.org.uk/about-us/careers/current-vacancies/data-scientist",
+   "comp": "£45k–£50k (posted)"
+  },
+  {
+   "company": "MVF",
+   "title": "Senior Data Scientist, Decision Science",
+   "location": "London",
+   "url": "https://careers.mvfglobal.com/jobs/8556569-senior-data-scientist-decision-science"
+  },
+  {
+   "company": "BAE Systems Digital Intelligence",
+   "title": "NSL- Data Scientist",
+   "location": "London",
+   "url": "https://cybercareers.baesystems.com/job/London-NSL-Data-Scientist/1458896033/"
+  },
+  {
+   "company": "BAE Systems Digital Intelligence",
+   "title": "Senior Data Scientist",
+   "location": "London",
+   "url": "https://cybercareers.baesystems.com/job/London-Senior-Data-Scientist/1275898301/"
+  },
+  {
+   "company": "Meta",
+   "title": "Data Scientist, Product Analytics",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-product-analytics-at-meta-4485053470"
+  },
+  {
+   "company": "Meta",
+   "title": "Data Scientist, Analytics (Technical Leadership)",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-analytics-technical-leadership-at-meta-4476630248"
+  },
+  {
+   "company": "IBM",
+   "title": "Data Scientist (AI) | National Security - eSC/eDV Required",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-ai-national-security-esc-edv-required-at-ibm-4483465987"
+  },
+  {
+   "company": "IBM",
+   "title": "AWS Data Scientist - Public Sector",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/aws-data-scientist-public-sector-at-ibm-4465557662"
+  },
+  {
+   "company": "SoftServe",
+   "title": "Lead Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/lead-data-scientist-at-softserve-4492452282"
+  },
+  {
+   "company": "Zepz",
+   "title": "Senior Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/senior-data-scientist-at-zepz-4491963219"
+  },
+  {
+   "company": "Atana Elements",
+   "title": "Senior Geoscience Data Scientist",
+   "location": "London (on-site)",
+   "url": "https://uk.linkedin.com/jobs/view/senior-geoscience-data-scientist-at-atana-elements-4492817227"
+  },
+  {
+   "company": "Ceto",
+   "title": "Data Scientist / ML Engineer",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-ml-engineer-at-ceto-4488153437"
+  },
+  {
+   "company": "QuantumBlack (McKinsey)",
+   "title": "Data Scientist - QuantumBlack, AI by McKinsey",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-quantumblack-ai-by-mckinsey-at-quantumblack-ai-by-mckinsey-4485226052"
+  },
+  {
+   "company": "Gamingtec",
+   "title": "Senior Data Scientist (Recommendation Systems & GenAI)",
+   "location": "Harrow, London (remote-friendly)",
+   "url": "https://uk.linkedin.com/jobs/view/senior-data-scientist-recommendation-systems-genai-at-gamingtec-4488913655"
+  },
+  {
+   "company": "Slalom",
+   "title": "Applied AI Data Scientist - Senior Consultant",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/applied-ai-data-scientist-senior-consultant-at-slalom-4493762937"
+  }
  ]
 }
