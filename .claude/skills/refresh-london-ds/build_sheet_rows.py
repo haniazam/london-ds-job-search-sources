@@ -42,8 +42,10 @@ for r in sorted(rows, key=lambda r: (r["Company"].lower(), r["Level"] != "Senior
     if u not in prev_active: notes.append(f"NEW (refresh {DATE})")
     if brief: notes.append("FITS BRIEF")
     notes.append(f"verified via {via_of(r['Apply URL (unique active post)'])}")
+    prev_status = (prev_active.get(u) or [""] * 9)[7].strip()          # the user's pipeline status (Applied, Interview...) is keyed by URL: keep it
+    status = prev_status if prev_status and prev_status.lower() not in ("active", "unverified") else "Active"
     out.append([r["Company"], r["Role"], "Standard DS", r["Level"], r["Approx London TC"], r["Location"],
-                r["Apply URL (unique active post)"], "Active", "; ".join(notes)])
+                r["Apply URL (unique active post)"], status, "; ".join(notes)])
 missing = [v for k, v in prev_active.items() if k not in seen]
 # a board the run could not read (429 / gated) makes its rows unverified, never closed: carry them forward
 unv_path = "/tmp/ldn_ds_unverified.json"; unv = json.load(open(unv_path)) if os.path.exists(unv_path) else {}

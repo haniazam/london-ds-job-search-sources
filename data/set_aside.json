@@ -490,8 +490,28 @@
   "closed"
  ],
  [
-  "Faculty (Data Scientist)",
-  "Closed — not returned by Ashby API on the 2026-12-01 refresh (was live on 2026-11-30)",
+  "Coefficient (Data Scientist)",
+  "Closed — not returned by Workable feed on the 2026-12-02 refresh (was live on 2026-12-01)",
+  "closed"
+ ],
+ [
+  "QIMA (Lead Data Scientist – Virtual Models)",
+  "Closed — not returned by SmartRecruiters API on the 2026-12-02 refresh (was live on 2026-12-01)",
+  "closed"
+ ],
+ [
+  "Zego (Lead Data Scientist)",
+  "Closed — not returned by Ashby API on the 2026-12-02 refresh (was live on 2026-12-01)",
+  "closed"
+ ],
+ [
+  "Zego (Lead Product Data Scientist)",
+  "Closed — not returned by Ashby API on the 2026-12-02 refresh (was live on 2026-12-01)",
+  "closed"
+ ],
+ [
+  "Zego (Data Scientist)",
+  "Closed — not returned by Ashby API on the 2026-12-02 refresh (was live on 2026-12-01)",
   "closed"
  ]
 ]

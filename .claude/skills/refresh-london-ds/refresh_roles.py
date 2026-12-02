@@ -27,10 +27,12 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
                     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 LON = re.compile(r"london|canary wharf|united kingdom|\buk\b|england", re.I)   # Workday sites label offices (Barclays: "Canary Wharf, 1 Churchill Place")
 SENIOR = re.compile(r"senior|staff|lead|principal|head|director|manager|\bsr\.?\b|distinguished|vice president|\bvp\b|\bavp\b|executive director", re.I)
-EXCLUDE = re.compile(r"intern|graduate|apprentice|placement|industrial year|working student|fixed.?term|\bFTC\b|\bcontract\b|fractional|part.?time", re.I)
+EXCLUDE = re.compile(r"intern|graduate|apprentice|placement|industrial year|working student|fixed.?term|\bFTC\b|\bcontract\b|fractional|part.?time|^\s*20[2-3]\d\b", re.I)   # a leading intake year (\"2027 Junior Data Scientist\") is a graduate scheme
 
 def level(t): return "Senior+" if SENIOR.search(t) else "Regular/Mid"
 
+import http.cookiejar
+urllib.request.install_opener(urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar())))   # Workday's Cloudflare 429s a cookieless client; the __cf_bm cookie from its first reply lets the next call through
 def get(url, t=20, post=None, retries=1):
     data = json.dumps(post).encode() if post is not None else None
     hdr = dict(UA)
@@ -118,25 +120,41 @@ for q in ["data scientist", "applied scientist"]:
 
 # ---------------- Workday CXS (mostly 0 London DS; re-check) ----------------
 WORKDAY = REG["workday"]
+wd_slept = 0.0    # Cloudflare rate-limits the CXS API per IP as a slowly refilling burst budget (2 Dec 2026: every tenant 429'd on a
+                  # cookieless burst): fetch the site page first for its cookie, back off 30s/60s on 429 while the run's total back-off is
+                  # under 10 min, then one attempt per tenant; what still fails carries forward as unverified
 for name, url in WORKDAY.items():
-    try:
-        # page through the search: big tenants (LSEG, Citi, Barclays) have more than 20 "data scientist" matches
-        # worldwide, and the London ones are not guaranteed to be in the first page (missed LSEG x4 on 27 Nov 2026)
-        postings, offset = [], 0
-        while True:
-            d = json.loads(get(url, post={"appliedFacets": {}, "limit": 20, "offset": offset,
-                                          "searchText": "data scientist"}))
-            page = d.get("jobPostings", []); postings += page; offset += len(page)
-            if not page or offset >= int(d.get("total", 0) or 0) or offset >= 200: break
-            time.sleep(1)
-        for j in postings:
-            t = j.get("title", ""); loc = j.get("locationsText", "")
-            if DS.search(t) and LON.search(loc) and not EXCLUDE.search(t):
-                host = url.split("/wday/")[0]; site = url.rstrip("/").rsplit("/", 2)[-2]
-                active.append((name, t, level(t), loc, f"{host}/en-US/{site}{j.get('externalPath', '')}"))
-    except Exception as e:
-        print(f"[workday] {name}: {type(e).__name__} — rows carried forward as unverified", file=sys.stderr)
+    host = url.split("/wday/")[0]; site = url.rstrip("/").rsplit("/", 2)[-2]
+    postings, err = None, None
+    for attempt in range(3 if wd_slept < 600 else 1):
+        try:
+            try: get(f"{host}/en-US/{site}", 15)          # a 429 here still sets the __cf_bm cookie
+            except Exception: pass
+            # page through the search: big tenants (LSEG, Citi, Barclays) have more than 20 "data scientist" matches
+            # worldwide, and the London ones are not guaranteed to be in the first page (missed LSEG x4 on 27 Nov 2026)
+            got, offset = [], 0
+            while True:
+                d = json.loads(get(url, post={"appliedFacets": {}, "limit": 20, "offset": offset,
+                                              "searchText": "data scientist"}, retries=0))
+                page = d.get("jobPostings", []); got += page; offset += len(page)
+                if not page or offset >= int(d.get("total", 0) or 0) or offset >= 200: break
+                time.sleep(1)
+            postings = got; break
+        except Exception as e:
+            err = e
+            if "429" in str(e) and attempt < 2 and wd_slept < 600: time.sleep(30 * (attempt + 1)); wd_slept += 30 * (attempt + 1); continue
+            break
+    if postings is None:
+        print(f"[workday] {name}: {type(err).__name__} {getattr(err, 'code', '')} — rows carried forward as unverified", file=sys.stderr)
         unverified("workday", url.split("//")[1].split("/")[0].split(".")[0])   # tenant host, matches //<tenant>. in the row URL
+        continue
+    hits = 0
+    for j in postings:
+        t = j.get("title", ""); loc = j.get("locationsText", "")
+        if DS.search(t) and LON.search(loc) and not EXCLUDE.search(t):
+            active.append((name, t, level(t), loc, f"{host}/en-US/{site}{j.get('externalPath', '')}")); hits += 1
+    print(f"[workday] {name}: {len(postings)} matches, {hits} London DS", file=sys.stderr)
+    time.sleep(5)
 
 # ---------------- Workable (widget API; rate-limits hard -> pace calls) ----------------
 wk_strikes = 0    # consecutive accounts lost to 429 -> after 2, one un-slept attempt each (bounds the pass at ~2 min, not ~40)

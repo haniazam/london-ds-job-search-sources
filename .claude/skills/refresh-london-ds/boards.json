@@ -3,7 +3,6 @@
  "greenhouse": [
   "airbnb",
   "akunacapital",
-  "amplitude",
   "anaplan",
   "anthropic",
   "artefact",
@@ -24,13 +23,12 @@
   "databricks",
   "datadog",
   "dataiku",
-  "deepmind",
   "deliveroo",
   "dept",
   "doordashusa",
   "drweng",
   "dunnhumby",
-  "elasticsearch",
+  "elastic",
   "engineersgate",
   "exoduspoint",
   "figma",
@@ -419,7 +417,8 @@
   "tailscom": "Tails.com",
   "volter-demo": "Volter",
   "cint": "Cint",
-  "prevail": "Prevail Partners"
+  "prevail": "Prevail Partners",
+  "elastic": "Elastic"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
