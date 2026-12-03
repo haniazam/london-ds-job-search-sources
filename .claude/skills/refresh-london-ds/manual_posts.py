@@ -24,10 +24,10 @@ def verified_rows(pause=3.0):
         try:
             with urllib.request.urlopen(urllib.request.Request(p["url"], headers=UA), timeout=35) as f: page = f.read().decode("utf-8", "replace")
         except Exception as e:
-            print(f"[manual] {p['company']} — {p['title']}: {type(e).__name__}{' ' + str(e.code) if isinstance(e, urllib.error.HTTPError) else ''} ({'closed' if isinstance(e, urllib.error.HTTPError) and e.code in (404, 410) else 'unverified this run'})", file=sys.stderr)
             # LinkedIn answers 404 and 429 interchangeably while throttling (seen 3 Dec 2026), so only a non-LinkedIn
             # 404/410 is a closure; a dead LinkedIn post is detected by its 200 generic-listing <title> below.
             gone = isinstance(e, urllib.error.HTTPError) and e.code in (404, 410) and "linkedin.com" not in p["url"]
+            print(f"[manual] {p['company']} — {p['title']}: {type(e).__name__}{' ' + str(e.code) if isinstance(e, urllib.error.HTTPError) else ''} ({'closed' if gone else 'unverified this run'})", file=sys.stderr)
             if not gone: UNVERIFIED_URLS.append(p["url"].split("?")[0])
             continue
         m = re.search(r"<title>(.*?)</title>", page, re.S); title = html.unescape(m.group(1)) if m else ""
