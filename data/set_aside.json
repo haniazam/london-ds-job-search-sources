@@ -295,16 +295,6 @@
   "closed"
  ],
  [
-  "Marshmallow (Junior Pricing Data Scientist)",
-  "Closed — not returned by Ashby API on the 2026-11-17 refresh (was live on 2026-10-23)",
-  "closed"
- ],
- [
-  "Marshmallow (Pricing Data Scientist)",
-  "Closed — not returned by Ashby API on the 2026-11-17 refresh (was live on 2026-10-23)",
-  "closed"
- ],
- [
   "Moonpig (Data Scientist)",
   "Closed — not returned by Lever API on the 2026-11-17 refresh (was live on 2026-10-23)",
   "closed"
@@ -460,11 +450,6 @@
   "closed"
  ],
  [
-  "Artefact (Senior Data Scientist)",
-  "Closed — not returned by Greenhouse API on the 2026-11-27 refresh (was live on 2026-11-26)",
-  "closed"
- ],
- [
   "Airwallex (Staff Data Scientist)",
   "Closed — not returned by Ashby API on the 2026-12-01 refresh (was live on 2026-11-30)",
   "closed"
@@ -512,6 +497,21 @@
  [
   "Sainsbury's (Data Scientist)",
   "Closed — not returned by employer site (title verified) on the 2026-12-03 refresh (was live on 2026-12-02)",
+  "closed"
+ ],
+ [
+  "Deliveroo (Senior Data Scientist - Business Operations)",
+  "Closed — not returned by Greenhouse API on the 2026-12-04 refresh (was live on 2026-12-03)",
+  "closed"
+ ],
+ [
+  "ElevenLabs (Data Scientist - Product Analytics)",
+  "Closed — not returned by Ashby API on the 2026-12-04 refresh (was live on 2026-12-03)",
+  "closed"
+ ],
+ [
+  "Lovable (Data Scientist, Growth)",
+  "Closed — not returned by Ashby API on the 2026-12-04 refresh (was live on 2026-12-03)",
   "closed"
  ]
 ]
