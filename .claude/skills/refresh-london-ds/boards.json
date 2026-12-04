@@ -102,6 +102,7 @@
   "carwow",
   "chainalysis-careers",
   "chattermill",
+  "cint",
   "cohere",
   "comind",
   "deel",
@@ -143,8 +144,7 @@
   "wayve",
   "xyz-reality",
   "zego",
-  "zilch",
-  "cint"
+  "zilch"
  ],
  "lever": [
   "analyticpartners",
@@ -192,6 +192,7 @@
   "Deloitte6",
   "GenomicsEngland",
   "IQVIA",
+  "NBCUniversal3",
   "PublicisGroupe",
   "ReedBusinessInformationLimited",
   "SyngentaGroup",
@@ -418,7 +419,8 @@
   "volter-demo": "Volter",
   "cint": "Cint",
   "prevail": "Prevail Partners",
-  "elastic": "Elastic"
+  "elastic": "Elastic",
+  "NBCUniversal3": "NBCUniversal"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
