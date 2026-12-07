@@ -5,7 +5,7 @@ Why this exists: some live postings sit on sites with no API (LinkedIn, employer
 Teamtailor). They used to be merged into the Sheet by hand, which is how roles got lost. Now
 they are data: refresh_roles.py imports verified_rows() and includes them like any other
 source, and a post that stops verifying is reported, not silently kept.
-Usage (standalone, to append to an existing run): python3 manual_posts.py /tmp/ldn_ds_active_pay.csv
+Usage (standalone, to append to an existing run): python3 manual_posts.py /tmp/ldn_ds_active.csv  (then re-run pay_enrich.py)
 """
 import csv, json, os, re, sys, time, html, urllib.request, urllib.error
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -24,28 +24,35 @@ def verified_rows(pause=3.0):
         try:
             with urllib.request.urlopen(urllib.request.Request(p["url"], headers=UA), timeout=35) as f: page = f.read().decode("utf-8", "replace")
         except Exception as e:
-            print(f"[manual] {p['company']} — {p['title']}: {type(e).__name__} (unverified this run)", file=sys.stderr)
-            if not (isinstance(e, urllib.error.HTTPError) and e.code in (404, 410)): UNVERIFIED_URLS.append(p["url"].split("?")[0])
+            # LinkedIn answers 404 and 429 interchangeably while throttling (seen 3 Dec 2026), so only a non-LinkedIn
+            # 404/410 is a closure; a dead LinkedIn post is detected by its 200 generic-listing <title> below.
+            gone = isinstance(e, urllib.error.HTTPError) and e.code in (404, 410) and "linkedin.com" not in p["url"]
+            print(f"[manual] {p['company']} — {p['title']}: {type(e).__name__}{' ' + str(e.code) if isinstance(e, urllib.error.HTTPError) else ''} ({'closed' if gone else 'unverified this run'})", file=sys.stderr)
+            if not gone: UNVERIFIED_URLS.append(p["url"].split("?")[0])
             continue
-        m = re.search(r"<title>(.*?)</title>", page, re.S); title = html.unescape(m.group(1)) if m else ""
+        m = re.search(r"<title[^>]*>(.*?)</title>", page, re.S); title = re.sub(r"<!--.*?-->", "", html.unescape(m.group(1))) if m else ""
         if re.search(r"data scien", title, re.I) and not DEAD.search(title) and not PAGE_DEAD.search(page):
             rows.append({"Company": p["company"], "Role": p["title"], "Role Type": classify(p["title"]), "Level": "Senior+" if SEN.search(p["title"]) else "Regular/Mid",
                          "Location": p.get("location", "London"), "Apply URL (unique active post)": p["url"], "Status": "Active", "Notes": "manual post, title-verified", "Approx London TC": p.get("comp", "")})
+        elif not title and not PAGE_DEAD.search(page):
+            # a JS-rendered page (e.g. higher.gs.com, Next.js) ships an empty <title>: no verdict, so unverified — never closed
+            print(f"[manual] {p['company']} — {p['title']}: page has no <title> (JS-rendered) — unverified this run", file=sys.stderr)
+            UNVERIFIED_URLS.append(p["url"].split("?")[0])
         else:
             print(f"[manual] {p['company']} — {p['title']}: CLOSED or generic title {title[:60]!r}", file=sys.stderr)
         time.sleep(pause)
     print(f"[manual] {len(rows)} hand-added posts verified live", file=sys.stderr)
     return rows
 if __name__ == "__main__":
-    target = sys.argv[1] if len(sys.argv) > 1 else "/tmp/ldn_ds_active_pay.csv"
+    target = sys.argv[1] if len(sys.argv) > 1 else "/tmp/ldn_ds_active.csv"
     rows = verified_rows()
     with open(target, newline="", encoding="utf-8") as f: rd = csv.DictReader(f); cols = rd.fieldnames; existing = list(rd)
     have = {r.get("Apply URL (unique active post)", "").split("?")[0] for r in existing}
     add = [r for r in rows if r["Apply URL (unique active post)"].split("?")[0] not in have]
-    for r in add:
-        if not r.get("Approx London TC"):
-            k = "senior" if SEN.search(r["Role"]) else "data scientist"; med = 95 if k == "senior" else 90
-            r["Approx London TC"] = f"£{int(med*0.85)}k–£{int(med*1.25)}k (market est.; ITJobsWatch London median £{med}k for {k})"
+    # comp is NOT invented here: append to the pre-pay CSV (/tmp/ldn_ds_active.csv) and re-run pay_enrich.py, which reads the
+    # posting text for a posted range before falling back to a sourced or market figure (a flat market band here once
+    # overwrote Ceto's posted "up to £140k" — 7 Dec 2026)
+    if "_pay" in target: print(f"[manual] WARNING: {target} is the enriched CSV — append to /tmp/ldn_ds_active.csv and re-run pay_enrich.py instead", file=sys.stderr)
     # insert before the divider row so the active block stays contiguous
     div = next((i for i, r in enumerate(existing) if (r.get("Company") or "").startswith("— COMPANIES")), len(existing))
     out = existing[:div] + [{c: r.get(c, "") for c in cols} for r in add] + existing[div:]

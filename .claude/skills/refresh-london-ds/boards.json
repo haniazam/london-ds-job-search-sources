@@ -3,7 +3,6 @@
  "greenhouse": [
   "airbnb",
   "akunacapital",
-  "amplitude",
   "anaplan",
   "anthropic",
   "artefact",
@@ -24,13 +23,12 @@
   "databricks",
   "datadog",
   "dataiku",
-  "deepmind",
   "deliveroo",
   "dept",
   "doordashusa",
   "drweng",
   "dunnhumby",
-  "elasticsearch",
+  "elastic",
   "engineersgate",
   "exoduspoint",
   "figma",
@@ -56,6 +54,7 @@
   "ocadogroup",
   "onrunning",
   "optiver",
+  "payuk",
   "physicsx",
   "pinterest",
   "polyai",
@@ -82,28 +81,36 @@
   "typeform",
   "unity3d",
   "valtech",
+  "via",
   "virtu",
   "wehrtyou",
   "wheely",
   "winton",
   "wise",
   "wppmedia",
-  "via",
-  "payuk"
+  "oodlefinance",
+  "butternutbox"
  ],
  "ashby": [
   "Abound",
+  "Cint",
+  "airwallex",
   "arq",
+  "arrive",
+  "beamery",
   "bolt",
   "carwow",
   "chainalysis-careers",
   "chattermill",
+  "cint",
   "cohere",
   "comind",
   "deel",
+  "edited",
   "elevenlabs",
   "faculty",
   "gradient-labs",
+  "hawk",
   "hims-and-hers",
   "iwoca.co.uk",
   "jack-jill-external-ats",
@@ -114,6 +121,7 @@
   "loveholidays",
   "marshmallow",
   "moneybox",
+  "moss",
   "multiverse",
   "neko-health",
   "omaze",
@@ -123,10 +131,12 @@
   "quantexa",
   "quantum",
   "ramp",
+  "refractal",
   "relay",
   "render",
   "socure",
   "synthesia",
+  "teya",
   "trainline",
   "twelve",
   "voleon",
@@ -135,10 +145,8 @@
   "xyz-reality",
   "zego",
   "zilch",
-  "beamery",
-  "teya",
-  "moss",
-  "airwallex"
+  "mubi",
+  "fleek"
  ],
  "lever": [
   "analyticpartners",
@@ -165,6 +173,7 @@
   "homeprotect",
   "hometrack",
   "humara-2",
+  "infosys-consulting-europe",
   "minderacraft",
   "motabilityfoundation",
   "oritain",
@@ -172,10 +181,11 @@
   "primait",
   "productmadness",
   "resultance",
+  "ripjar",
   "uncapped",
   "vortexa",
   "warden-ai",
-  "infosys-consulting-europe"
+  "prevail"
  ],
  "smartrecruiters": [
   "Checkoutcom1",
@@ -183,14 +193,17 @@
   "Deloitte6",
   "GenomicsEngland",
   "IQVIA",
+  "NBCUniversal3",
   "PublicisGroupe",
   "ReedBusinessInformationLimited",
+  "SyngentaGroup",
   "Talan",
   "Trainline",
   "asos",
-  "wise",
+  "entain",
   "qima",
-  "SyngentaGroup"
+  "sportradar",
+  "wise"
  ],
  "pinpoint": [
   "accenture",
@@ -204,7 +217,10 @@
   "stint",
   "surgohealth",
   "systematica",
-  "dogstrust"
+  "dogstrust",
+  "ravelin",
+  "youlend",
+  "uktv"
  ],
  "recruitee": [
   "cityscience"
@@ -237,13 +253,30 @@
   "Citi": "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
   "Barclays": "https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs",
   "Roche": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs",
-  "AIG": "https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/aig/jobs"
+  "AIG": "https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/aig/jobs",
+  "AEGIS London": "https://aegislondon.wd3.myworkdayjobs.com/wday/cxs/aegislondon/Careers/jobs",
+  "Cisco": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs",
+  "Ryan Specialty": "https://ryansg.wd5.myworkdayjobs.com/wday/cxs/ryansg/Ryan_Specialty_Career_Site/jobs",
+  "Frontier Economics": "https://frontiereconomics.wd3.myworkdayjobs.com/wday/cxs/frontiereconomics/Frontier_Economics_Careers/jobs",
+  "Betway (Super Group)": "https://myhcm.wd3.myworkdayjobs.com/wday/cxs/myhcm/Betway/jobs",
+  "LexisNexis Risk Solutions": "https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/RiskSolutions/jobs",
+  "Lloyds Banking Group": "https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/LBG_Careers/jobs"
  },
  "recruiters_exclude": [
   "jobgether",
   "QuriousAssociatesLimited",
   "Degree6",
-  "kimarutalent"
+  "kimarutalent",
+  "Anson McCade",
+  "DataCareers",
+  "Dataworks",
+  "McGregor Boyall",
+  "Orbis Group",
+  "Saragossa",
+  "Stanton House",
+  "Women in Data",
+  "MPower Plus",
+  "trg. (Tenth Revolution Group)"
  ],
  "display_names": {
   "deepmind": "Google DeepMind",
@@ -381,7 +414,30 @@
   "axle-energy": "Axle Energy",
   "SyngentaGroup": "Syngenta",
   "dogstrust": "Dogs Trust",
-  "payuk": "Pay.UK"
+  "payuk": "Pay.UK",
+  "sportradar": "Sportradar",
+  "arrive": "Arrive",
+  "Cint": "Cint",
+  "edited": "EDITED",
+  "hawk": "Hawk",
+  "refractal": "Refractal",
+  "argusmedia": "Argus Media",
+  "labgenius": "LabGenius",
+  "entain": "Entain",
+  "oodlefinance": "Oodle Finance",
+  "ravelin": "Ravelin Technology",
+  "youlend": "YouLend",
+  "ripjar": "Ripjar",
+  "butternutbox": "Butternut Box",
+  "tailscom": "Tails.com",
+  "volter-demo": "Volter",
+  "cint": "Cint",
+  "prevail": "Prevail Partners",
+  "elastic": "Elastic",
+  "NBCUniversal3": "NBCUniversal",
+  "mubi": "MUBI",
+  "uktv": "UKTV (BBC Studios)",
+  "fleek": "Fleek"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
@@ -413,12 +469,26 @@
   "JPMorgan Chase & Co.": "JPMorgan Chase",
   "BNY Mellon": "BNY",
   "Fitch Solutions": "Fitch Group",
-  "Fitch Ratings": "Fitch Group"
+  "Fitch Ratings": "Fitch Group",
+  "Viator": "Tripadvisor",
+  "Cirium": "LexisNexis Risk Solutions",
+  "BBC Studios": "UKTV (BBC Studios)",
+  "Betway Global": "Betway (Super Group)",
+  "QuantumBlack, AI by McKinsey": "QuantumBlack (McKinsey)",
+  "Tails.com | B Corp": "Tails.com",
+  "Ravelin Technology": "Ravelin",
+  "Ipsos in the UK": "Ipsos",
+  "Perrigo Company plc": "Perrigo",
+  "Our Future Health UK": "Our Future Health"
  },
  "teamtailor": [
   "bluelightcard",
   "mypos",
-  "yonder"
+  "yonder",
+  "argusmedia",
+  "labgenius",
+  "tailscom",
+  "volter-demo"
  ],
  "oraclehcm": {
   "_doc": "Oracle HCM Cloud career sites: host + siteNumber; refresh_roles.py queries the public recruitingCEJobRequisitions finder (keyword, paged).",
@@ -429,11 +499,25 @@
   "BNY": {
    "host": "eofe.fa.us2.oraclecloud.com",
    "site": "CX_1001"
+  },
+  "Compare the Market": {
+   "host": "ebet.fa.em3.oraclecloud.com",
+   "site": "CX_1"
+  },
+  "Ipsos": {
+   "host": "ecqf.fa.em2.oraclecloud.com",
+   "site": "IpsosCareers"
+  },
+  "Sainsbury's": {
+   "host": "hdhe.fa.em3.oraclecloud.com",
+   "site": "CX"
   }
  },
  "successfactors": {
   "_doc": "SAP SuccessFactors career sites (base URL); refresh_roles.py parses the server-rendered /search/?q= page.",
-  "Fitch Group": "https://careers.fitch.group"
+  "Fitch Group": "https://careers.fitch.group",
+  "Perrigo": "https://careers.perrigo.com",
+  "Capgemini": "https://careers.capgemini.com"
  },
  "apple": {
   "_doc": "jobs.apple.com search API with the GBR location filter.",
