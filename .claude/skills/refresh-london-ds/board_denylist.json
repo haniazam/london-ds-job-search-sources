@@ -41,11 +41,15 @@
   },
   "workday": {
    "icon": "ICON Strategic Solutions (CRO staffing arm): lead was Reading not London, and search resolved to a Clinical Data Manager post — 26 Nov 2026; re-proposed 30 Nov, only Senior DS post is Reading/Dublin",
-   "justeat": "CXS endpoint /justeat_careers/jobs answers 422 to every search body (unregistered 30 Nov, re-proposed 2 Dec); the LinkedIn lead resolved to a Senior Data Analyst post — 2 Dec 2026"
+   "justeat": "CXS endpoint /justeat_careers/jobs answers 422 to every search body (unregistered 30 Nov, re-proposed 2 Dec); the LinkedIn lead resolved to a Senior Data Analyst post — 2 Dec 2026",
+   "standard": "standard.wd1 'Search' site is The Standard (US insurer; all 29 postings US: Atlanta, Denver, Remote USA), not Standard Chartered — 7 Dec 2026"
   },
   "pinpoint": {
    "ipsos": "Ipsos UK Pinpoint board has 0 postings — nothing to verify as UK DS — 30 Nov 2026",
    "transferroom": "Pinpoint stub board holding only demo postings (Head of DEI / Customer Service Rep), no DS or real UK role — 30 Nov 2026"
+  },
+  "teamtailor": {
+   "volter-demo": "demo-suffixed Teamtailor tenant; getvolter.com shows no careers page so the board cannot be confirmed as Volter's own — 7 Dec 2026"
   }
  },
  "patterns": {

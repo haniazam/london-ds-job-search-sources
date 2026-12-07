@@ -144,7 +144,8 @@
   "wayve",
   "xyz-reality",
   "zego",
-  "zilch"
+  "zilch",
+  "mubi"
  ],
  "lever": [
   "analyticpartners",
@@ -218,7 +219,8 @@
   "systematica",
   "dogstrust",
   "ravelin",
-  "youlend"
+  "youlend",
+  "uktv"
  ],
  "recruitee": [
   "cityscience"
@@ -255,13 +257,26 @@
   "AEGIS London": "https://aegislondon.wd3.myworkdayjobs.com/wday/cxs/aegislondon/Careers/jobs",
   "Cisco": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs",
   "Ryan Specialty": "https://ryansg.wd5.myworkdayjobs.com/wday/cxs/ryansg/Ryan_Specialty_Career_Site/jobs",
-  "Frontier Economics": "https://frontiereconomics.wd3.myworkdayjobs.com/wday/cxs/frontiereconomics/Frontier_Economics_Careers/jobs"
+  "Frontier Economics": "https://frontiereconomics.wd3.myworkdayjobs.com/wday/cxs/frontiereconomics/Frontier_Economics_Careers/jobs",
+  "Betway (Super Group)": "https://myhcm.wd3.myworkdayjobs.com/wday/cxs/myhcm/Betway/jobs",
+  "LexisNexis Risk Solutions": "https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/RiskSolutions/jobs",
+  "Lloyds Banking Group": "https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/LBG_Careers/jobs"
  },
  "recruiters_exclude": [
   "jobgether",
   "QuriousAssociatesLimited",
   "Degree6",
-  "kimarutalent"
+  "kimarutalent",
+  "Anson McCade",
+  "DataCareers",
+  "Dataworks",
+  "McGregor Boyall",
+  "Orbis Group",
+  "Saragossa",
+  "Stanton House",
+  "Women in Data",
+  "MPower Plus",
+  "trg. (Tenth Revolution Group)"
  ],
  "display_names": {
   "deepmind": "Google DeepMind",
@@ -420,7 +435,9 @@
   "cint": "Cint",
   "prevail": "Prevail Partners",
   "elastic": "Elastic",
-  "NBCUniversal3": "NBCUniversal"
+  "NBCUniversal3": "NBCUniversal",
+  "mubi": "MUBI",
+  "uktv": "UKTV (BBC Studios)"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
@@ -452,7 +469,17 @@
   "JPMorgan Chase & Co.": "JPMorgan Chase",
   "BNY Mellon": "BNY",
   "Fitch Solutions": "Fitch Group",
-  "Fitch Ratings": "Fitch Group"
+  "Fitch Ratings": "Fitch Group",
+  "Viator": "Tripadvisor",
+  "Cirium": "LexisNexis Risk Solutions",
+  "BBC Studios": "UKTV (BBC Studios)",
+  "Betway Global": "Betway (Super Group)",
+  "QuantumBlack, AI by McKinsey": "QuantumBlack (McKinsey)",
+  "Tails.com | B Corp": "Tails.com",
+  "Ravelin Technology": "Ravelin",
+  "Ipsos in the UK": "Ipsos",
+  "Perrigo Company plc": "Perrigo",
+  "Our Future Health UK": "Our Future Health"
  },
  "teamtailor": [
   "bluelightcard",
