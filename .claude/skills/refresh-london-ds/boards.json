@@ -145,7 +145,8 @@
   "xyz-reality",
   "zego",
   "zilch",
-  "mubi"
+  "mubi",
+  "fleek"
  ],
  "lever": [
   "analyticpartners",
@@ -169,7 +170,6 @@
   "clarity-ai",
   "day30",
   "flinks",
-  "friendmts",
   "homeprotect",
   "hometrack",
   "humara-2",
@@ -415,7 +415,6 @@
   "SyngentaGroup": "Syngenta",
   "dogstrust": "Dogs Trust",
   "payuk": "Pay.UK",
-  "friendmts": "Friend MTS",
   "sportradar": "Sportradar",
   "arrive": "Arrive",
   "Cint": "Cint",
@@ -437,7 +436,8 @@
   "elastic": "Elastic",
   "NBCUniversal3": "NBCUniversal",
   "mubi": "MUBI",
-  "uktv": "UKTV (BBC Studios)"
+  "uktv": "UKTV (BBC Studios)",
+  "fleek": "Fleek"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
