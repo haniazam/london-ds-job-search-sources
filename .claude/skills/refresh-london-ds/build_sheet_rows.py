@@ -44,7 +44,13 @@ for r in sorted(rows, key=lambda r: (r["Company"].lower(), r["Level"] != "Senior
     notes.append(f"verified via {via_of(r['Apply URL (unique active post)'])}")
     prev_status = (prev_active.get(u) or [""] * 9)[7].strip()          # the user's pipeline status (Applied, Interview...) is keyed by URL: keep it
     status = prev_status if prev_status and prev_status.lower() not in ("active", "unverified") else "Active"
-    out.append([r["Company"], r["Role"], "Standard DS", r["Level"], r["Approx London TC"], r["Location"],
+    comp = r["Approx London TC"]
+    pv = prev_active.get(u)
+    if pv and "market est" in comp and re.search(r"\((posted|sourced)", pv[4]):
+        # the posting text could not be read this run (LinkedIn/ATS 429), so the posted or sourced figure the Sheet already
+        # holds stays — a market band must never overwrite employer data (Ceto "up to £140k (posted)" was lost this way, 7 Dec 2026)
+        comp = pv[4]; print(f"[sheet] kept prior comp for {r['Company']} | {r['Role']}: {comp[:60]}", file=sys.stderr)
+    out.append([r["Company"], r["Role"], "Standard DS", r["Level"], comp, r["Location"],
                 r["Apply URL (unique active post)"], status, "; ".join(notes)])
 missing = [v for k, v in prev_active.items() if k not in seen]
 # a board the run could not read (429 / gated) makes its rows unverified, never closed: carry them forward
@@ -79,7 +85,7 @@ def page_verdict(url):
         with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=35) as f: page = f.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e: return "closed" if e.code in (404, 410) else "error"   # 429/403/5xx: unreadable, never closed
     except Exception: return "error"
-    m = re.search(r"<title>(.*?)</title>", page, re.S); title = _h.unescape(m.group(1)).strip() if m else ""
+    m = re.search(r"<title[^>]*>(.*?)</title>", page, re.S); title = _h.unescape(m.group(1)).strip() if m else ""
     # a bot-wall (Cloudflare "Just a moment…" / challenge) or a page with no <title> at all is unreadable, not evidence of
     # closure — Workday tenants sit behind Cloudflare and answer with a challenge page when rate-limited (27 Nov 2026)
     if re.search(r"just a moment|cf-chl|challenge-platform|/cdn-cgi/challenge|enable javascript and cookies", page[:6000], re.I) or not title: return "error"

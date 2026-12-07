@@ -492,7 +492,7 @@ def workable_page_fallback(accts):
             title = body = ""
             try:
                 if "jobs.workable.com/view" in u:
-                    tm = re.search(r"<title>(.*?)</title>", get(u, 30), re.S); title = tm.group(1) if tm else ""
+                    tm = re.search(r"<title[^>]*>(.*?)</title>", get(u, 30), re.S); title = tm.group(1) if tm else ""
                 elif pw:
                     pg.goto(u, wait_until="domcontentloaded", timeout=45000)
                     try: pg.wait_for_load_state("networkidle", timeout=8000)
@@ -564,7 +564,7 @@ if os.path.exists(DISC):
             page = get(u, 30)
         except Exception as e:
             print(f"[discovered] {p['company']}: {type(e).__name__} — carried forward as unverified", file=sys.stderr); unverified("manual", u.split("?")[0]); continue
-        tm = re.search(r"<title>(.*?)</title>", page, re.S); title = (tm.group(1) if tm else "").lower()
+        tm = re.search(r"<title[^>]*>(.*?)</title>", page, re.S); title = (tm.group(1) if tm else "").lower()
         if re.search(r"data scien", title) and not re.search(r"no longer|not found|not available|closed|expired|jobs search|\d,\d{3}\+ ", title) \
                 and not PAGE_DEAD.search(page):
             active.append((p["company"], p["title"], level(p["title"]), p["location"], u)); hits += 1

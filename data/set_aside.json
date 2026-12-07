@@ -210,11 +210,6 @@
   "closed"
  ],
  [
-  "Haven (Senior Data Scientist)",
-  "Closed — not returned by employer site (title verified) on the 2026-10-13 refresh (was live on 2026-10-13)",
-  "closed"
- ],
- [
   "Informed Solutions (Lead Data Scientist)",
   "Closed — Workable page answers 410 on the 2026-10-13 refresh (was live on 2026-10-13)",
   "closed"
@@ -352,11 +347,6 @@
  [
   "ICF (Associate Data Scientist)",
   "Closed — not returned by Workday API on the 2026-11-19 refresh (was live on 2026-11-18)",
-  "closed"
- ],
- [
-  "Deliveroo (Senior Data Scientist - Experimentation)",
-  "Closed — not returned by Greenhouse API on the 2026-11-20 refresh (was live on 2026-11-19)",
   "closed"
  ],
  [
@@ -512,6 +502,26 @@
  [
   "Lovable (Data Scientist, Growth)",
   "Closed — not returned by Ashby API on the 2026-12-04 refresh (was live on 2026-12-03)",
+  "closed"
+ ],
+ [
+  "ARQ (Senior Data Scientist, FinCrime)",
+  "Closed — not returned by Ashby API on the 2026-12-07 refresh (was live on 2026-12-04)",
+  "closed"
+ ],
+ [
+  "Monzo (Senior Data Scientist)",
+  "Closed — not returned by Greenhouse API on the 2026-12-07 refresh (was live on 2026-12-04)",
+  "closed"
+ ],
+ [
+  "WPP Media (SVP, Data Science Lead, CoE - Global Clients)",
+  "Closed — not returned by Greenhouse API on the 2026-12-07 refresh (was live on 2026-12-04)",
+  "closed"
+ ],
+ [
+  "Zilch (Senior Data Scientist)",
+  "Closed — not returned by Ashby API on the 2026-12-07 refresh (was live on 2026-12-04)",
   "closed"
  ]
 ]
