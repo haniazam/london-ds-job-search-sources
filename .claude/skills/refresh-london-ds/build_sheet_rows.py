@@ -81,6 +81,17 @@ def page_verdict(url):
     import urllib.request, urllib.error, html as _h
     try: from manual_posts import UA, DEAD, PAGE_DEAD
     except Exception: UA, DEAD, PAGE_DEAD = {"User-Agent": "Mozilla/5.0"}, re.compile(r"no longer|not found|expired|jobs search", re.I), re.compile(r"\"status\"\s*,\s*\"EXPIRED\"", re.I)
+    # Oracle HCM job pages are JS-rendered (urllib sees only the generic shell), so ask the public requisition-details
+    # finder instead: a posted requisition has ExternalPostedStartDate; one that only renders by ID is unposted (closed).
+    mo = re.match(r"https://([^/]+)/hcmUI/CandidateExperience/en/sites/([^/]+)/job/(\d+)", url)
+    if mo:
+        host, site, jid = mo.groups()
+        try:
+            api = f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?onlyData=true&finder=ById;Id=%22{jid}%22,siteNumber={site}"
+            with urllib.request.urlopen(urllib.request.Request(api, headers=UA), timeout=35) as f: items = json.load(f).get("items") or []
+        except Exception: return "error"
+        if not items: return "closed"
+        return "live" if items[0].get("ExternalPostedStartDate") and not items[0].get("ExternalPostedEndDate") else "closed"
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=35) as f: page = f.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e: return "closed" if e.code in (404, 410) else "error"   # 429/403/5xx: unreadable, never closed
