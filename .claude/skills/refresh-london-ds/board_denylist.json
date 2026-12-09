@@ -6,26 +6,51 @@
    "GoldmanSachs2": "three-job stub, all US — 10/11 Oct 2026",
    "HCLTechHungary": "regional Hungary board, 0 postings — 10/11 Oct 2026",
    "TescoBengaluru": "Tesco's Bengaluru tech centre, not Welwyn/London — 10 Oct 2026",
-   "TRGInc": "TRG Inc (US), not TRG Screen (greenhouse trgscreen is the real board) — 10 Oct 2026"
+   "TRGInc": "TRG Inc (US), not TRG Screen (greenhouse trgscreen is the real board) — 10 Oct 2026",
+   "BAESystems3": "7-post stub board with 0 DS roles; BAE Systems Digital Intelligence posts on jobsearch.baesystems.com — 26 Nov 2026"
   },
   "workable": {
    "magic-careers": "unverifiable (Workable 429); not confirmed as MAGIC AI's board — 10/11 Oct 2026",
    "axle-energy": "Axle Energy board empty (0 jobs) — nothing to verify as UK DS — 23 Oct 2026",
-   "g-mass": "unverifiable (Workable 429); not confirmed as employer own UK board — 23 Oct 2026"
+   "g-mass": "unverifiable (Workable 429); not confirmed as employer own UK board — 23 Oct 2026",
+   "friendmts": "Friend MTS Workable board has 0 jobs — nothing to verify as UK DS — 30 Nov 2026"
   },
   "ashby": {
    "magic.dev": "Magic.dev (San Francisco ML lab), not Magic Memories / MAGIC AI — 10/11 Oct 2026",
    "acuity-insights": "Acuity Insights (Canada), not Acuity Analytics — 10 Oct 2026",
    "stealth": "Generic 'Stealth Startup' board, no UK postings — 19 Oct 2026",
    "melotech": "Melotech: Berlin-only postings, no UK role — 21 Oct 2026",
-   "pulse": "Pulse Group board has 0 UK postings (10 jobs, none UK) — 23 Oct 2026"
+   "pulse": "Pulse Group board has 0 UK postings (10 jobs, none UK) — 23 Oct 2026",
+   "haystacknews": "Haystack News (US/Lima offices only); the LinkedIn 'Haystack' London lead is a different company — 26 Nov 2026",
+   "atg": "ATG (New York/San Francisco AI lab), not ATG Entertainment UK — 30 Nov 2026",
+   "trustly": "Trustly (Swedish payments group; its DS roles are New York), not Trust Payments whose Senior DS lead is Bromley — 4 Dec 2026"
   },
   "greenhouse": {
    "acuity-insights": "Acuity Insights (Canada), not Acuity Analytics — 10 Oct 2026",
-   "haven": "Haven Interactive Studios (Montreal games studio), not the London Haven DS employer — 19 Oct 2026"
+   "haven": "Haven Interactive Studios (Montreal games studio), not the London Haven DS employer — 19 Oct 2026",
+   "capgeminideutschlandgmbh": "Capgemini Deutschland GmbH board: 128 German-only postings, 0 UK — 30 Nov 2026",
+   "archer56": "Archer Aviation (San Jose eVTOL; 2 Hampshire posts), not Archer IRM whose 'Senior Specialist, Data Scientist' is the London lead — 30 Nov 2026",
+   "digitalfuturesacademy": "Digital Futures Academy board has 0 jobs — nothing to verify as UK DS — 30 Nov 2026",
+   "orbisk": "Orbisk (Dutch food-waste startup, Amsterdam/Randstad only), not Orbis Group London — 30 Nov 2026",
+   "deepmind": "board gone (API and job-boards page 404); Google DeepMind now lists roles on Google Careers, covered by the google.com pass — 2 Dec 2026",
+   "amplitude": "board gone (API 404); had 0 London DS — 2 Dec 2026",
+   "elasticsearch": "wrong token; Elastic's board is 'elastic' (registered) — 2 Dec 2026"
   },
   "lever": {
    "mpower": "mPower: US-only Lever board, not a London employer — 13 Oct 2026"
+  },
+  "workday": {
+   "icon": "ICON Strategic Solutions (CRO staffing arm): lead was Reading not London, and search resolved to a Clinical Data Manager post — 26 Nov 2026; re-proposed 30 Nov, only Senior DS post is Reading/Dublin",
+   "justeat": "CXS endpoint /justeat_careers/jobs answers 422 to every search body (unregistered 30 Nov, re-proposed 2 Dec); the LinkedIn lead resolved to a Senior Data Analyst post — 2 Dec 2026",
+   "standard": "standard.wd1 'Search' site is The Standard (US insurer; all 29 postings US: Atlanta, Denver, Remote USA), not Standard Chartered — 7 Dec 2026",
+   "aalto": "Aalto University (Finland) Workday tenant, matched to an AALTO HAPS (Farnborough) 'Data Scientist' lead; not a London employer board — 9 Dec 2026"
+  },
+  "pinpoint": {
+   "ipsos": "Ipsos UK Pinpoint board has 0 postings — nothing to verify as UK DS — 30 Nov 2026",
+   "transferroom": "Pinpoint stub board holding only demo postings (Head of DEI / Customer Service Rep), no DS or real UK role — 30 Nov 2026"
+  },
+  "teamtailor": {
+   "volter-demo": "demo-suffixed Teamtailor tenant; getvolter.com shows no careers page so the board cannot be confirmed as Volter's own — 7 Dec 2026"
   }
  },
  "patterns": {
