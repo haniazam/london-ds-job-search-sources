@@ -42,7 +42,8 @@
   "workday": {
    "icon": "ICON Strategic Solutions (CRO staffing arm): lead was Reading not London, and search resolved to a Clinical Data Manager post — 26 Nov 2026; re-proposed 30 Nov, only Senior DS post is Reading/Dublin",
    "justeat": "CXS endpoint /justeat_careers/jobs answers 422 to every search body (unregistered 30 Nov, re-proposed 2 Dec); the LinkedIn lead resolved to a Senior Data Analyst post — 2 Dec 2026",
-   "standard": "standard.wd1 'Search' site is The Standard (US insurer; all 29 postings US: Atlanta, Denver, Remote USA), not Standard Chartered — 7 Dec 2026"
+   "standard": "standard.wd1 'Search' site is The Standard (US insurer; all 29 postings US: Atlanta, Denver, Remote USA), not Standard Chartered — 7 Dec 2026",
+   "aalto": "Aalto University (Finland) Workday tenant, matched to an AALTO HAPS (Farnborough) 'Data Scientist' lead; not a London employer board — 9 Dec 2026"
   },
   "pinpoint": {
    "ipsos": "Ipsos UK Pinpoint board has 0 postings — nothing to verify as UK DS — 30 Nov 2026",

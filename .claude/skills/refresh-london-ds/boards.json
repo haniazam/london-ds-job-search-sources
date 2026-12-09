@@ -10,6 +10,7 @@
   "blacklane",
   "blenheimchalcot",
   "braze",
+  "butternutbox",
   "c3iot",
   "capco",
   "capitalontap",
@@ -53,6 +54,7 @@
   "monzo",
   "ocadogroup",
   "onrunning",
+  "oodlefinance",
   "optiver",
   "payuk",
   "physicsx",
@@ -63,6 +65,7 @@
   "quberesearchandtechnologies",
   "rapp",
   "rockstargames",
+  "roku",
   "schonfeld",
   "signifyd95",
   "sohohouseco",
@@ -87,9 +90,7 @@
   "wheely",
   "winton",
   "wise",
-  "wppmedia",
-  "oodlefinance",
-  "butternutbox"
+  "wppmedia"
  ],
  "ashby": [
   "Abound",
@@ -109,6 +110,8 @@
   "edited",
   "elevenlabs",
   "faculty",
+  "fleek",
+  "flock",
   "gradient-labs",
   "hawk",
   "hims-and-hers",
@@ -122,6 +125,7 @@
   "marshmallow",
   "moneybox",
   "moss",
+  "mubi",
   "multiverse",
   "neko-health",
   "omaze",
@@ -144,9 +148,7 @@
   "wayve",
   "xyz-reality",
   "zego",
-  "zilch",
-  "mubi",
-  "fleek"
+  "zilch"
  ],
  "lever": [
   "analyticpartners",
@@ -437,7 +439,9 @@
   "NBCUniversal3": "NBCUniversal",
   "mubi": "MUBI",
   "uktv": "UKTV (BBC Studios)",
-  "fleek": "Fleek"
+  "fleek": "Fleek",
+  "flock": "Flock",
+  "roku": "Roku"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
