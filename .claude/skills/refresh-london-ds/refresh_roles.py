@@ -349,6 +349,14 @@ def spa_refresh():
             caps = []
             pg.on("response", lambda r: caps.append(r.text()) if "animal/v1/job/search" in r.url else None)
             goto("https://www.lifeatspotify.com/jobs?q=data%20scientist&l=london", 3000)
+            # The feed answered but listed no job at all (not even outside London/DS): that is a blocked or broken
+            # API (2026-12-10: every search, filtered or not, returned result=[]), not an employer with no roles.
+            total = 0
+            for body in caps:
+                try: total += len(json.loads(body).get("result", []) or [])
+                except Exception: pass
+            if not caps or total == 0:
+                raise RuntimeError(f"Spotify feed returned {len(caps)} response(s) with 0 jobs in total — unreadable, rows carried forward")
             for body in caps:
                 try: d = json.loads(body)
                 except Exception: continue
@@ -460,6 +468,41 @@ if HAVE_PW:
     except Exception as e:
         print("[spa] failed:", type(e).__name__, e, file=sys.stderr)
         for site in SPA_HOSTS: spa_fail(site, e)
+
+# A JS site whose feed could not be read: give each carried row its own verdict from the job page itself
+# (server-rendered title). 404/410 -> closed; 200 naming the role -> live; anything else -> stays unverified.
+def spa_page_fallback(hosts):
+    SNAP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "data", "snapshots")
+    snaps = sorted(f for f in (os.listdir(SNAP) if os.path.isdir(SNAP) else []) if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.csv", f))
+    if not snaps: return []
+    DEADT = re.compile(r"\b404\b|not found|no longer|expired|jobs search", re.I)
+    out = []
+    for h in list(hosts):
+        rows = [r for r in csv.DictReader(open(os.path.join(SNAP, snaps[-1]), encoding="utf-8")) if h in r.get("Apply URL (unique active post)", "")]
+        verdicts = 0
+        for r in rows:
+            u, role = r["Apply URL (unique active post)"], r["Role"]
+            try:
+                tm = re.search(r"<title>(.*?)</title>", get(u, 30), re.S); title = html.unescape(tm.group(1)) if tm else ""
+            except urllib.error.HTTPError as e:
+                if e.code in (404, 410): verdicts += 1; print(f"[spa-page] {h}: DEAD ({e.code}) — {role}", file=sys.stderr)
+                else: print(f"[spa-page] {h}: HTTP {e.code} on {u} — stays unverified", file=sys.stderr)
+                continue
+            except Exception as e:
+                print(f"[spa-page] {h}: {type(e).__name__} on {u} — stays unverified", file=sys.stderr); continue
+            if not title: print(f"[spa-page] {h}: no <title> on {u} — stays unverified", file=sys.stderr); continue
+            verdicts += 1
+            live = role.lower()[:25] in title.lower() and not DEADT.search(title)
+            print(f"[spa-page] {h}: {'live' if live else 'DEAD'} — {role} ({title[:60]!r})", file=sys.stderr)
+            if live: out.append((r["Company"], role, level(role), r.get("Location") or "London", u))
+        if verdicts == len(rows): UNVERIFIED["spa"].remove(h)
+    if not UNVERIFIED.get("spa"): UNVERIFIED.pop("spa", None)
+    return out
+if UNVERIFIED.get("spa"):
+    try:
+        active += spa_page_fallback([h for h in UNVERIFIED["spa"] if h in ("www.lifeatspotify", "www.gresearch", "bloomberg.avature", "careers.point72")])
+    except Exception as e:
+        print("[spa-page] failed:", type(e).__name__, e, file=sys.stderr)
 
 # ---------------- Workable fallback: the widget API 429s from cloud egress IPs, but the job pages still load ----------------
 # For each account the API pass lost to 429, re-check the rows the last snapshot carried for it by their own page:

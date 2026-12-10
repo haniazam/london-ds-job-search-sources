@@ -505,11 +505,6 @@
   "closed"
  ],
  [
-  "Monzo (Senior Data Scientist)",
-  "Closed — not returned by Greenhouse API on the 2026-12-07 refresh (was live on 2026-12-04)",
-  "closed"
- ],
- [
   "WPP Media (SVP, Data Science Lead, CoE - Global Clients)",
   "Closed — not returned by Greenhouse API on the 2026-12-07 refresh (was live on 2026-12-04)",
   "closed"
@@ -545,13 +540,18 @@
   "closed"
  ],
  [
-  "Trainline (Senior Data Scientist)",
-  "Closed — not returned by Ashby API on the 2026-12-09 refresh (was live on 2026-12-08)",
+  "WPP Media (Director, Data Science and Solutions, UK)",
+  "Closed — not returned by Greenhouse API on the 2026-12-09 refresh (was live on 2026-12-08)",
   "closed"
  ],
  [
-  "WPP Media (Director, Data Science and Solutions, UK)",
-  "Closed — not returned by Greenhouse API on the 2026-12-09 refresh (was live on 2026-12-08)",
+  "Volter (Data Scientist)",
+  "Closed — not returned by Teamtailor API on the 2026-12-10 refresh (was live on 2026-12-09)",
+  "closed"
+ ],
+ [
+  "Wise (Lead Data Scientist - KYC/onboarding)",
+  "Closed — not returned by SmartRecruiters API on the 2026-12-10 refresh (was live on 2026-12-09)",
   "closed"
  ]
 ]
