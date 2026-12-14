@@ -13,7 +13,8 @@
    "magic-careers": "unverifiable (Workable 429); not confirmed as MAGIC AI's board — 10/11 Oct 2026",
    "axle-energy": "Axle Energy board empty (0 jobs) — nothing to verify as UK DS — 23 Oct 2026",
    "g-mass": "unverifiable (Workable 429); not confirmed as employer own UK board — 23 Oct 2026",
-   "friendmts": "Friend MTS Workable board has 0 jobs — nothing to verify as UK DS — 30 Nov 2026"
+   "friendmts": "Friend MTS Workable board has 0 jobs — nothing to verify as UK DS — 30 Nov 2026",
+   "capgemini-insurance": "Capgemini Insurance sub-tenant: 435 jobs, 0 in the UK, and the lead's post F2BB00FD82 is gone — 14 Dec 2026"
   },
   "ashby": {
    "magic.dev": "Magic.dev (San Francisco ML lab), not Magic Memories / MAGIC AI — 10/11 Oct 2026",
@@ -34,7 +35,8 @@
    "orbisk": "Orbisk (Dutch food-waste startup, Amsterdam/Randstad only), not Orbis Group London — 30 Nov 2026",
    "deepmind": "board gone (API and job-boards page 404); Google DeepMind now lists roles on Google Careers, covered by the google.com pass — 2 Dec 2026",
    "amplitude": "board gone (API 404); had 0 London DS — 2 Dec 2026",
-   "elasticsearch": "wrong token; Elastic's board is 'elastic' (registered) — 2 Dec 2026"
+   "elasticsearch": "wrong token; Elastic's board is 'elastic' (registered) — 2 Dec 2026",
+   "zepzgroup": "Zepz's old Greenhouse board is empty (0 jobs); Zepz now posts on Hibob (zepz.careers.hibob.com), which renders no title headless — 14 Dec 2026"
   },
   "lever": {
    "mpower": "mPower: US-only Lever board, not a London employer — 13 Oct 2026"

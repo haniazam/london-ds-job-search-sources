@@ -187,7 +187,8 @@
   "uncapped",
   "vortexa",
   "warden-ai",
-  "prevail"
+  "prevail",
+  "carnallfarrar"
  ],
  "smartrecruiters": [
   "Checkoutcom1",
@@ -262,7 +263,10 @@
   "Frontier Economics": "https://frontiereconomics.wd3.myworkdayjobs.com/wday/cxs/frontiereconomics/Frontier_Economics_Careers/jobs",
   "Betway (Super Group)": "https://myhcm.wd3.myworkdayjobs.com/wday/cxs/myhcm/Betway/jobs",
   "LexisNexis Risk Solutions": "https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/RiskSolutions/jobs",
-  "Lloyds Banking Group": "https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/LBG_Careers/jobs"
+  "Lloyds Banking Group": "https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/LBG_Careers/jobs",
+  "Fractal": "https://fractal.wd1.myworkdayjobs.com/wday/cxs/fractal/Careers/jobs",
+  "Visa": "https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs",
+  "Depop": "https://etsy.wd5.myworkdayjobs.com/wday/cxs/etsy/Depop_Careers/jobs"
  },
  "recruiters_exclude": [
   "jobgether",
@@ -441,7 +445,9 @@
   "uktv": "UKTV (BBC Studios)",
   "fleek": "Fleek",
   "flock": "Flock",
-  "roku": "Roku"
+  "roku": "Roku",
+  "optimapartners": "Optima Partners",
+  "carnallfarrar": "Carnall Farrar"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
@@ -483,7 +489,15 @@
   "Ravelin Technology": "Ravelin",
   "Ipsos in the UK": "Ipsos",
   "Perrigo Company plc": "Perrigo",
-  "Our Future Health UK": "Our Future Health"
+  "Our Future Health UK": "Our Future Health",
+  "Amazon Science": "Amazon",
+  "LexisNexis Risk Solutions": "RELX",
+  "CF": "Carnall Farrar",
+  "McKinsey & Company": "QuantumBlack (McKinsey)",
+  "VOIS": "Vodafone",
+  "Vodafone Intelligent Solutions": "Vodafone",
+  "Butternut Box | B Corp": "Butternut Box",
+  "Prevail Partners Limited": "Prevail"
  },
  "teamtailor": [
   "bluelightcard",
@@ -492,7 +506,8 @@
   "argusmedia",
   "labgenius",
   "tailscom",
-  "volter-demo"
+  "volter-demo",
+  "optimapartners"
  ],
  "oraclehcm": {
   "_doc": "Oracle HCM Cloud career sites: host + siteNumber; refresh_roles.py queries the public recruitingCEJobRequisitions finder (keyword, paged).",

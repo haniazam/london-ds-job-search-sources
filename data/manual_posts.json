@@ -1,5 +1,5 @@
 {
- "_doc": "Individual postings on sites the refresh has no API handler for (LinkedIn, employer career sites). Each is re-verified on every refresh by GET + <title> (a dead post returns 200 with a generic title). Add a post here only with its unique posting URL; remove it when the refresh reports it closed.",
+ "_doc": "Individual postings on sites the refresh has no API handler for (LinkedIn, employer career sites). Each is re-verified on every refresh by GET + <title> (a dead post returns 200 with a generic title). Add a post here only with its unique posting URL; remove it when the refresh reports it closed. A post with \"js\": true sits on a JavaScript-rendered site (IBM, Meta, Vodafone/Eightfold, Slalom/Avature): the GET title is generic, so manual_posts.py re-verifies it in headless Chromium by <title>, og:title or <h1>.",
  "posts": [
   {
    "company": "QuantumBlack (McKinsey)",
@@ -268,6 +268,95 @@
    "location": "London (Holborn, hybrid)",
    "url": "https://sainsburys.jobs/jobs/description/400062217",
    "comp": ""
+  },
+  {
+   "company": "Muzz",
+   "title": "Senior Data Scientist",
+   "location": "London (Aldgate, hybrid)",
+   "url": "https://muzz.com/us/en/careers/data-scientist/",
+   "comp": "£80k–£90k + equity (posted)"
+  },
+  {
+   "company": "Muzz",
+   "title": "Data Scientist",
+   "location": "London (Aldgate, hybrid)",
+   "url": "https://muzz.com/us/en/careers/marketing-data-scientist/",
+   "comp": "£55k–£75k + equity (posted)"
+  },
+  {
+   "company": "Dunelm",
+   "title": "Senior Data Scientist",
+   "location": "Hybrid (Leicester/London)",
+   "url": "https://www.dunelmcareers.com/vacancies/38592/senior-data-scientist.html"
+  },
+  {
+   "company": "Dunelm",
+   "title": "Data Scientist",
+   "location": "Hybrid (Leicester/London)",
+   "url": "https://www.dunelmcareers.com/vacancies/38593/data-scientist.html"
+  },
+  {
+   "company": "IBM",
+   "title": "Data Scientist - Artificial Intelligence | UK Public Sector",
+   "location": "London / Hursley / Leicester / Manchester (hybrid)",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail/Data-Scientist-Artificial-Intelligence-UK-Public-Sector/132034",
+   "js": true
+  },
+  {
+   "company": "IBM",
+   "title": "AWS Data Scientist - Public Sector",
+   "location": "London / Hursley / Leicester / Manchester (hybrid)",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail/AWS-Data-Scientist-Public-Sector/132041",
+   "js": true
+  },
+  {
+   "company": "IBM",
+   "title": "Senior AI & Data Scientist – Generative AI, Agentic AI & Multi-Cloud - Public Sector",
+   "location": "London / Hursley / Leicester / Manchester (hybrid)",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146727",
+   "js": true
+  },
+  {
+   "company": "Meta",
+   "title": "Data Scientist, Product Analytics",
+   "location": "London",
+   "url": "https://www.metacareers.com/profile/job_details/1144181248272927/",
+   "js": true
+  },
+  {
+   "company": "Meta",
+   "title": "Data Scientist, Product Analytics",
+   "location": "London",
+   "url": "https://www.metacareers.com/profile/job_details/4502174973433397/",
+   "js": true
+  },
+  {
+   "company": "Meta",
+   "title": "Data Scientist, Analytics (Technical Leadership)",
+   "location": "London",
+   "url": "https://www.metacareers.com/profile/job_details/1407517847676303/",
+   "js": true
+  },
+  {
+   "company": "Meta",
+   "title": "Data Science Manager, Core Ads Growth",
+   "location": "London",
+   "url": "https://www.metacareers.com/profile/job_details/2079843306024512/",
+   "js": true
+  },
+  {
+   "company": "Vodafone",
+   "title": "Lead Data Scientist",
+   "location": "London",
+   "url": "https://jobs.vodafone.com/careers/job/563018698347975",
+   "js": true
+  },
+  {
+   "company": "Slalom",
+   "title": "Applied AI Data Scientist - Senior Consultant",
+   "location": "London / Manchester (hybrid)",
+   "url": "https://jobs.slalom.com/en_US/careersmarketplace/JobDetail?jobId=4274",
+   "js": true
   }
  ]
 }
