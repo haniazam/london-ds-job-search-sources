@@ -16,7 +16,13 @@ OUT_DIR = os.environ.get("SHEET_OUT", "/tmp")
 COLS = ["Company", "Role", "Role Type", "Level", "Approx London TC", "Location", "Apply URL (unique active post)", "Status", "Notes"]
 rows = [r for r in csv.DictReader(open(SRC, encoding="utf-8")) if r.get("Role Type") == "Standard DS" and not EXCLUDE.search(r["Role"]) and london_ok(r["Location"])]
 for r in rows: r["Location"] = norm_loc(r["Location"])
-key = lambda u: (u or "").split("?")[0].rstrip("/")
+def key(u):
+    """Row identity. A Workday job URL carries its location slug (…/job/<location>/<Title>_<ReqId>) and the tenant
+    rewrites that slug when the posting's location is edited, so the same requisition came back as a NEW row plus an
+    Unverified ghost of the old URL (SHI JR3788, 15 Dec 2026): key Workday rows by host + requisition id instead."""
+    u = (u or "").split("?")[0].rstrip("/")
+    m = re.match(r"(https?://[^/]*myworkdayjobs\.com)/.*/job/.*_([A-Za-z0-9-]+)$", u)
+    return f"{m.group(1)}/job/_{m.group(2)}" if m else u
 prev_rows, prev_date = [], None
 if PREV:
     prev_rows = json.load(open(PREV))
