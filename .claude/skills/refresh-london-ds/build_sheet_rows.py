@@ -39,10 +39,17 @@ else:                                                                           
         print(f"[sheet] no previous rows given; diffing against data/snapshots/{snaps[-1]}", file=sys.stderr)
 prev_active = {key(r[6]): r for r in prev_rows if len(r) >= 9 and r[6].startswith("http")}
 seen, out = set(), []
+# the same Workable posting can arrive twice: via the account's API (apply.workable.com/j/<id>, canonical) and via the
+# cross-employer feed (jobs.workable.com/view/<id>/<slug>, from discovered_posts.json). One role, one row: when both
+# exist for the same company + title keep the API URL and treat the feed URL as superseded (not closed — Carnall
+# Farrar Data Scientist, 16 Dec 2026).
+_api_wk = {(r["Company"].lower(), r["Role"].lower()) for r in rows if "apply.workable.com/" in r["Apply URL (unique active post)"]}
 for r in sorted(rows, key=lambda r: (r["Company"].lower(), r["Level"] != "Senior+", r["Role"].lower())):
     u = key(r["Apply URL (unique active post)"])
     if u in seen: continue
     seen.add(u)
+    if "jobs.workable.com/view/" in u and (r["Company"].lower(), r["Role"].lower()) in _api_wk:
+        print(f"[sheet] {r['Company']} | {r['Role']}: feed URL superseded by the apply.workable.com post", file=sys.stderr); continue
     brief = r["Level"] == "Senior+" and bool(BRIEF.search(r["Role"]))
     notes = []
     if u not in prev_active: notes.append(f"NEW (refresh {DATE})")
@@ -110,6 +117,10 @@ def page_verdict(url):
     return "closed" if (DEAD.search(title) or PAGE_DEAD.search(page)) else "generic"
 closed, carried, rescued = [], [], []
 for v in missing:
+    if "jobs.workable.com/view/" in v[6] and (v[0].lower(), v[1].lower()) in _api_wk:
+        # the account's API now returns this posting under its canonical apply.workable.com URL (listed above): the
+        # feed URL is the same role, so it is neither closed nor carried forward
+        print(f"[sheet] {v[0]} | {v[1]}: feed URL superseded by the apply.workable.com post", file=sys.stderr); continue
     k = unreadable(v[6])
     if not k:
         verdict = page_verdict(v[6]); reg = registered(v[6])

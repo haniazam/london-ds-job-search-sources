@@ -485,11 +485,6 @@
   "closed"
  ],
  [
-  "Deliveroo (Senior Data Scientist - Business Operations)",
-  "Closed — not returned by Greenhouse API on the 2026-12-04 refresh (was live on 2026-12-03)",
-  "closed"
- ],
- [
   "ElevenLabs (Data Scientist - Product Analytics)",
   "Closed — not returned by Ashby API on the 2026-12-04 refresh (was live on 2026-12-03)",
   "closed"
@@ -607,6 +602,21 @@
  [
   "Wise (Senior Data Science Lead - AML Risk)",
   "Closed — not returned by SmartRecruiters API on the 2026-12-15 refresh (was live on 2026-12-14)",
+  "closed"
+ ],
+ [
+  "Daintta (Data Scientist Analyst)",
+  "Closed — not returned by employer site (title verified) on the 2026-12-16 refresh (was live on 2026-12-15)",
+  "closed"
+ ],
+ [
+  "loveholidays (Data Scientist)",
+  "Closed — not returned by Ashby API on the 2026-12-16 refresh (was live on 2026-12-15)",
+  "closed"
+ ],
+ [
+  "Ravelin Technology (Junior Data Scientist)",
+  "Closed — not returned by Pinpoint API on the 2026-12-16 refresh (was live on 2026-12-15)",
   "closed"
  ]
 ]
