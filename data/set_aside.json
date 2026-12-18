@@ -340,11 +340,6 @@
   "closed"
  ],
  [
-  "ICF (Associate Data Scientist)",
-  "Closed — not returned by Workday API on the 2026-11-19 refresh (was live on 2026-11-18)",
-  "closed"
- ],
- [
   "Relay (Senior Data Scientist, Experimentation)",
   "Closed — not returned by Ashby API on the 2026-11-20 refresh (was live on 2026-11-19)",
   "closed"
@@ -642,6 +637,21 @@
  [
   "Teya (Data Scientist)",
   "Closed — not returned by Ashby API on the 2026-12-17 refresh (was live on 2026-12-16)",
+  "closed"
+ ],
+ [
+  "Cint (Senior Data Scientist)",
+  "Closed — not returned by Ashby API on the 2026-12-18 refresh (was live on 2026-12-17)",
+  "closed"
+ ],
+ [
+  "ClearScore (Senior Data Scientist - Full Stack)",
+  "Closed — not returned by Greenhouse API on the 2026-12-18 refresh (was live on 2026-12-17)",
+  "closed"
+ ],
+ [
+  "Google (Data Scientist Research Reliability Analytics)",
+  "Closed — not returned by google.com post (title verified) on the 2026-12-18 refresh (was live on 2026-12-17)",
   "closed"
  ]
 ]

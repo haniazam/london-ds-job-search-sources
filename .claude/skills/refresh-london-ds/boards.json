@@ -90,7 +90,8 @@
   "wheely",
   "winton",
   "wise",
-  "wppmedia"
+  "wppmedia",
+  "cloudbeds"
  ],
  "ashby": [
   "Abound",
@@ -447,7 +448,9 @@
   "flock": "Flock",
   "roku": "Roku",
   "optimapartners": "Optima Partners",
-  "carnallfarrar": "Carnall Farrar"
+  "carnallfarrar": "Carnall Farrar",
+  "cloudbeds": "Cloudbeds",
+  "prolific": "Prolific"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
