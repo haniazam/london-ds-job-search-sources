@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the hand-added postings in data/manual_posts.json by GET + <title> and return CSV rows.
+"""Verify the hand-added postings in data/manual_posts.json by GET + <title> (or og:title) and return CSV rows.
 
 Why this exists: some live postings sit on sites with no API (LinkedIn, employer career sites,
 Teamtailor). They used to be merged into the Sheet by hand, which is how roles got lost. Now
@@ -28,6 +28,9 @@ def verified_rows(pause=3.0):
             if not (isinstance(e, urllib.error.HTTPError) and e.code in (404, 410)): UNVERIFIED_URLS.append(p["url"].split("?")[0])
             continue
         m = re.search(r"<title>(.*?)</title>", page, re.S); title = html.unescape(m.group(1)) if m else ""
+        if not re.search(r"data scien", title, re.I):                       # Oracle HCM / SPA pages keep a generic <title> and name the role in og:title
+            og = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]*)"', page, re.I) or re.search(r'<meta[^>]+content="([^"]*)"[^>]+property="og:title"', page, re.I)
+            if og and re.search(r"data scien", og.group(1), re.I): title = html.unescape(og.group(1))
         if re.search(r"data scien", title, re.I) and not DEAD.search(title) and not PAGE_DEAD.search(page):
             rows.append({"Company": p["company"], "Role": p["title"], "Role Type": classify(p["title"]), "Level": "Senior+" if SEN.search(p["title"]) else "Regular/Mid",
                          "Location": p.get("location", "London"), "Apply URL (unique active post)": p["url"], "Status": "Active", "Notes": "manual post, title-verified", "Approx London TC": p.get("comp", "")})
