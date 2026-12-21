@@ -26,6 +26,7 @@ STANDARD_CORE = re.compile(r"""\b(
   | data\s+science\s+(manager|lead|leader|director|head|partner|team\s+lead|practice\s+lead)
   | (head|director|[se]vp|vp|(senior|executive)\s+vice\s+president|vice\s+president|chief|manager|lead|principal|senior\s+manager|sr\.?\s+manager)
         \s*(,|:|-|–|of)?\s*(of\s+)?(\w+[\s&/]+){0,3}data\s+science\b
+  | data\s+science\s*[,:\-–]\s*(vice\s+president|vp|avp|executive\s+director|associate|director|manager)\b
   | decision\s+scientists?
   | product\s+scientists?
   | analytics\s+scientists?
@@ -93,6 +94,8 @@ TESTS = [
     ("Senior Product Data Scientist", "Standard DS"),
     ("Senior/Staff Data Scientist - Measurement, Experimentation & Causal Inference", "Standard DS"),
     ("Senior Data Science Lead - AML Risk", "Standard DS"),
+    ("Real Estate Data Science, Vice President", "Standard DS"),
+    ("Risk Data Science - Associate - London", "Standard DS"),
     ("Lead Genomic Data Scientist - Cancer", "Standard DS"),
     ("Forward Deployed Data Scientist", "Standard DS"),
     ("Data Scientist II", "Standard DS"),

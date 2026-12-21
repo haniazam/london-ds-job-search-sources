@@ -60,6 +60,9 @@ def verified_rows(pause=3.0):
         m = re.search(r"<title[^>]*>(.*?)</title>", page, re.S); title = re.sub(r"<!--.*?-->", "", html.unescape(m.group(1))) if m else ""
         if p.get("js") and not re.search(r"data scien", title, re.I):   # JS-rendered site: the served HTML has a generic title
             title, page = rendered_title(p["url"])
+        elif not re.search(r"data scien", title, re.I):                     # Oracle HCM pages keep a generic <title> and name the role in og:title
+            og = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]*)"', page, re.I) or re.search(r'<meta[^>]+content="([^"]*)"[^>]+property="og:title"', page, re.I)
+            if og and re.search(r"data scien", og.group(1), re.I): title = html.unescape(og.group(1))
         if re.search(r"data scien", title, re.I) and not DEAD.search(title) and not PAGE_DEAD.search(page):
             rows.append({"Company": p["company"], "Role": p["title"], "Role Type": classify(p["title"]), "Level": "Senior+" if SEN.search(p["title"]) else "Regular/Mid",
                          "Location": p.get("location", "London"), "Apply URL (unique active post)": p["url"], "Status": "Active", "Notes": "manual post, title-verified", "Approx London TC": p.get("comp", "")})

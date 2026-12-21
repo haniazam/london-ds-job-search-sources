@@ -8,7 +8,8 @@
    "TescoBengaluru": "Tesco's Bengaluru tech centre, not Welwyn/London — 10 Oct 2026",
    "TRGInc": "TRG Inc (US), not TRG Screen (greenhouse trgscreen is the real board) — 10 Oct 2026",
    "BAESystems3": "7-post stub board with 0 DS roles; BAE Systems Digital Intelligence posts on jobsearch.baesystems.com — 26 Nov 2026",
-   "Verisk": "SmartRecruiters public API gated (totalFound 0, no public listing page) and the only lead posting (743999788868945 Data Scientist) 404s — 17 Dec 2026"
+   "Verisk": "SmartRecruiters public API gated (totalFound 0, no public listing page) and the only lead posting (743999788868945 Data Scientist) 404s — 17 Dec 2026",
+   "Intuitive": "Intuitive Surgical (da Vinci robots), matched an Intuit lead; 0 UK postings — 21 Dec 2026"
   },
   "workable": {
    "magic-careers": "unverifiable (Workable 429); not confirmed as MAGIC AI's board — 10/11 Oct 2026",
@@ -46,7 +47,8 @@
    "icon": "ICON Strategic Solutions (CRO staffing arm): lead was Reading not London, and search resolved to a Clinical Data Manager post — 26 Nov 2026; re-proposed 30 Nov, only Senior DS post is Reading/Dublin",
    "justeat": "CXS endpoint /justeat_careers/jobs answers 422 to every search body (unregistered 30 Nov, re-proposed 2 Dec); the LinkedIn lead resolved to a Senior Data Analyst post — 2 Dec 2026",
    "standard": "standard.wd1 'Search' site is The Standard (US insurer; all 29 postings US: Atlanta, Denver, Remote USA), not Standard Chartered — 7 Dec 2026",
-   "aalto": "Aalto University (Finland) Workday tenant, matched to an AALTO HAPS (Farnborough) 'Data Scientist' lead; not a London employer board — 9 Dec 2026"
+   "aalto": "Aalto University (Finland) Workday tenant, matched to an AALTO HAPS (Farnborough) 'Data Scientist' lead; not a London employer board — 9 Dec 2026",
+   "bentley": "bentley.wd503 'staff' tenant is Bentley University (Waltham, MA), not Bentley Systems; 0 DS posts — 21 Dec 2026"
   },
   "pinpoint": {
    "ipsos": "Ipsos UK Pinpoint board has 0 postings — nothing to verify as UK DS — 30 Nov 2026",

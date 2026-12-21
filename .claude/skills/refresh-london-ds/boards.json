@@ -149,7 +149,9 @@
   "wayve",
   "xyz-reality",
   "zego",
-  "zilch"
+  "zilch",
+  "conveo",
+  "zable"
  ],
  "lever": [
   "analyticpartners",
@@ -267,7 +269,8 @@
   "Lloyds Banking Group": "https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/LBG_Careers/jobs",
   "Fractal": "https://fractal.wd1.myworkdayjobs.com/wday/cxs/fractal/Careers/jobs",
   "Visa": "https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs",
-  "Depop": "https://etsy.wd5.myworkdayjobs.com/wday/cxs/etsy/Depop_Careers/jobs"
+  "Depop": "https://etsy.wd5.myworkdayjobs.com/wday/cxs/etsy/Depop_Careers/jobs",
+  "State Street": "https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs"
  },
  "recruiters_exclude": [
   "jobgether",
@@ -450,7 +453,10 @@
   "optimapartners": "Optima Partners",
   "carnallfarrar": "Carnall Farrar",
   "cloudbeds": "Cloudbeds",
-  "prolific": "Prolific"
+  "prolific": "Prolific",
+  "conveo": "Conveo",
+  "zable": "Zable",
+  "centellic": "Centellic"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
@@ -500,7 +506,9 @@
   "VOIS": "Vodafone",
   "Vodafone Intelligent Solutions": "Vodafone",
   "Butternut Box | B Corp": "Butternut Box",
-  "Prevail Partners Limited": "Prevail"
+  "Prevail Partners Limited": "Prevail",
+  "CTM Data & Electrical": "Compare the Market",
+  "Goldman Sachs Group": "Goldman Sachs"
  },
  "teamtailor": [
   "bluelightcard",
@@ -510,7 +518,8 @@
   "labgenius",
   "tailscom",
   "volter-demo",
-  "optimapartners"
+  "optimapartners",
+  "centellic"
  ],
  "oraclehcm": {
   "_doc": "Oracle HCM Cloud career sites: host + siteNumber; refresh_roles.py queries the public recruitingCEJobRequisitions finder (keyword, paged).",
@@ -533,6 +542,10 @@
   "Sainsbury's": {
    "host": "hdhe.fa.em3.oraclecloud.com",
    "site": "CX"
+  },
+  "Goldman Sachs": {
+   "host": "hdpc.fa.us2.oraclecloud.com",
+   "site": "CX_3002"
   }
  },
  "successfactors": {
