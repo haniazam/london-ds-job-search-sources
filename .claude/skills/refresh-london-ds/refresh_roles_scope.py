@@ -12,9 +12,14 @@ def via_of(u):
         if k in u: return v
     return "employer site (title verified)"
 NOT_LONDON = re.compile(r"united kingdom\s*[-–]\s*(?!london)[a-z]|\b(sunbury|cambridge|manchester|leeds|edinburgh|bristol|birmingham|glasgow|cardiff|oxford|reading|luton|leicester|nottingham|sheffield|belfast|newcastle|welwyn|peterborough|brighton|milton keynes|hemel)\b", re.I)
-def london_ok(loc):
-    """London or London-eligible: names London, or is UK-wide / remote-UK, but not a specific other UK city on its own."""
+CITY_TAIL = re.compile(r"[-–—(]\s*([A-Z][A-Za-z .'-]+?)\)?\s*$")   # "Product Data Scientist - Antwerp", "Data Scientist (New York)"
+def london_ok(loc, title=""):
+    """London or London-eligible: names London, or is UK-wide / remote-UK, but not a specific other UK city on its own.
+    A per-city post (title ends in a city that is also its primary location, e.g. Conveo's "Product Data Scientist - Antwerp"
+    with London only as a secondary location) is that city's post, not London's — the London sibling is listed on its own."""
     l = (loc or "").lower()
+    m = CITY_TAIL.search(title or "")
+    if m and "london" not in m.group(1).lower() and l.split(" (+")[0].split(",")[0].strip().startswith(m.group(1).lower().strip()): return False
     if "london" in l: return True
     if "remote" in l or "any location" in l or "hybrid" in l: return True
     return not NOT_LONDON.search(l)

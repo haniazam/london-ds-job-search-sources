@@ -653,7 +653,7 @@ for c, reason in NO_ROLE:
 
 # ---------------- scope: a specific non-London UK city on its own is out ----------------
 from refresh_roles_scope import london_ok
-active = [a for a in active if london_ok(a[3])]
+active = [a for a in active if london_ok(a[3], a[1])]
 # ---------------- write CSV ----------------
 json.dump(UNVERIFIED, open("/tmp/ldn_ds_unverified.json", "w"))
 # Proper display names (per CLAUDE.md) instead of raw ATS tokens.

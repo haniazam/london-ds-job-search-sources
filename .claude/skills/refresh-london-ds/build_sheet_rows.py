@@ -14,7 +14,7 @@ PREV = sys.argv[2] if len(sys.argv) > 2 and sys.argv[2].endswith(".json") else N
 DATE = sys.argv[3] if len(sys.argv) > 3 else datetime.date.today().isoformat()
 OUT_DIR = os.environ.get("SHEET_OUT", "/tmp")
 COLS = ["Company", "Role", "Role Type", "Level", "Approx London TC", "Location", "Apply URL (unique active post)", "Status", "Notes"]
-rows = [r for r in csv.DictReader(open(SRC, encoding="utf-8")) if r.get("Role Type") == "Standard DS" and not EXCLUDE.search(r["Role"]) and london_ok(r["Location"])]
+rows = [r for r in csv.DictReader(open(SRC, encoding="utf-8")) if r.get("Role Type") == "Standard DS" and not EXCLUDE.search(r["Role"]) and london_ok(r["Location"], r["Role"])]
 for r in rows: r["Location"] = norm_loc(r["Location"])
 def key(u):
     """Row identity. A Workday job URL carries its location slug (…/job/<location>/<Title>_<ReqId>) and the tenant
