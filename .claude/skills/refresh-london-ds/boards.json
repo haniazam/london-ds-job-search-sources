@@ -17,6 +17,7 @@
   "catonetworks",
   "clearscoretechnologylimited",
   "cleo",
+  "cloudbeds",
   "cloudflare",
   "coalition",
   "coinbase",
@@ -33,6 +34,7 @@
   "engineersgate",
   "exoduspoint",
   "figma",
+  "financialtimes33",
   "flowtraders",
   "focalsystems",
   "fosphamarketing",
@@ -90,8 +92,7 @@
   "wheely",
   "winton",
   "wise",
-  "wppmedia",
-  "cloudbeds"
+  "wppmedia"
  ],
  "ashby": [
   "Abound",
@@ -216,17 +217,18 @@
   "alcumus",
   "cfc",
   "convexin",
+  "dogstrust",
+  "energyaspects",
   "field",
   "kharon",
   "made-tech",
   "oxfordeconomics",
+  "ravelin",
   "stint",
   "surgohealth",
   "systematica",
-  "dogstrust",
-  "ravelin",
-  "youlend",
-  "uktv"
+  "uktv",
+  "youlend"
  ],
  "recruitee": [
   "cityscience"
@@ -412,7 +414,7 @@
   "trgscreen": "TRG Screen",
   "accenture": "Accenture",
   "warden-ai": "Warden AI",
-  "dept": "DEPT®",
+  "dept": "DEPT\u00ae",
   "beamery": "Beamery",
   "teya": "Teya",
   "infosys-consulting-europe": "Infosys Consulting",
@@ -456,7 +458,9 @@
   "prolific": "Prolific",
   "conveo": "Conveo",
   "zable": "Zable",
-  "centellic": "Centellic"
+  "centellic": "Centellic",
+  "energyaspects": "Energy Aspects",
+  "financialtimes33": "Financial Times"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",

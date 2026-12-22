@@ -65,7 +65,12 @@ for tok in GREENHOUSE:
     try:
         d = json.loads(get(f"https://boards-api.greenhouse.io/v1/boards/{tok}/jobs?content=false"))
     except Exception as e:
-        print(f"[gh] {tok}: {type(e).__name__} — rows carried forward as unverified", file=sys.stderr); unverified("greenhouse", tok, e); continue
+        # boards-api.greenhouse.io answers 404 for some LIVE boards since Dec 2026 (Intercom, Tripadvisor, Jane Street,
+        # Isomorphic Labs…) while api.greenhouse.io still serves the same /v1/boards/<token>/jobs — try it before judging
+        # the token dead. A 404 from both hosts is a dead token (its job pages redirect to <board>?error=true too).
+        try: d = json.loads(get(f"https://api.greenhouse.io/v1/boards/{tok}/jobs?content=false"))
+        except Exception as e2:
+            print(f"[gh] {tok}: {type(e2).__name__} on both API hosts — rows carried forward as unverified", file=sys.stderr); unverified("greenhouse", tok, e2); continue
     hits = []
     for j in d.get("jobs", []):
         t = j.get("title", ""); loc = (j.get("location") or {}).get("name", "")
