@@ -108,6 +108,7 @@
   "cint",
   "cohere",
   "comind",
+  "conveo",
   "deel",
   "edited",
   "elevenlabs",
@@ -140,6 +141,7 @@
   "refractal",
   "relay",
   "render",
+  "sensor-tower",
   "socure",
   "synthesia",
   "teya",
@@ -149,10 +151,9 @@
   "wayflyer",
   "wayve",
   "xyz-reality",
+  "zable",
   "zego",
-  "zilch",
-  "conveo",
-  "zable"
+  "zilch"
  ],
  "lever": [
   "analyticpartners",
@@ -414,7 +415,7 @@
   "trgscreen": "TRG Screen",
   "accenture": "Accenture",
   "warden-ai": "Warden AI",
-  "dept": "DEPT\u00ae",
+  "dept": "DEPT®",
   "beamery": "Beamery",
   "teya": "Teya",
   "infosys-consulting-europe": "Infosys Consulting",
@@ -460,7 +461,8 @@
   "zable": "Zable",
   "centellic": "Centellic",
   "energyaspects": "Energy Aspects",
-  "financialtimes33": "Financial Times"
+  "financialtimes33": "Financial Times",
+  "sensor-tower": "Sensor Tower"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
