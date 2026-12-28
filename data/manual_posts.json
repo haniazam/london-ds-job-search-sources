@@ -357,6 +357,181 @@
    "location": "London / Manchester (hybrid)",
    "url": "https://jobs.slalom.com/en_US/careersmarketplace/JobDetail?jobId=4274",
    "js": true
+  },
+  {
+   "company": "LSEG",
+   "title": "Director, Data Science (AI)",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/director-data-science-ai-at-lseg-4370694844",
+   "comp": "~£120k–£160k (est.)"
+  },
+  {
+   "company": "Wise",
+   "title": "Senior Data Science Lead - AML Risk",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-science-lead-aml-risk-at-wise-4382212311",
+   "comp": "£118.5k–£164k (posted: Wise SmartRecruiters posting Job Ad Salary Range £118,500-£164,000 base, same role on Wise's own board)"
+  },
+  {
+   "company": "AXA Group Operations",
+   "title": "Data Scientist Expert",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-expert-at-axa-group-operations-4496769789",
+   "comp": ""
+  },
+  {
+   "company": "BAE Systems Digital Intelligence",
+   "title": "Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-at-bae-systems-digital-intelligence-4503482498",
+   "comp": ""
+  },
+  {
+   "company": "BAE Systems Digital Intelligence",
+   "title": "NSL- Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/nsl-data-scientist-at-bae-systems-digital-intelligence-4492498003",
+   "comp": ""
+  },
+  {
+   "company": "Compare the Market",
+   "title": "Senior Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/senior-data-scientist-at-compare-the-market-4502258126",
+   "comp": ""
+  },
+  {
+   "company": "Defra",
+   "title": "SEO Spatial Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/seo-spatial-data-scientist-at-department-for-environment-food-and-rural-affairs-4500565424",
+   "comp": ""
+  },
+  {
+   "company": "Dunelm",
+   "title": "Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-at-dunelm-4499277328",
+   "comp": ""
+  },
+  {
+   "company": "Dunelm",
+   "title": "Senior Data Scientist (Pricing)",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/senior-data-scientist-pricing-at-dunelm-4499269556",
+   "comp": ""
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "Real Estate Data Science, Vice President",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/real-estate-data-science-vice-president-at-goldman-sachs-4471344542",
+   "comp": ""
+  },
+  {
+   "company": "IBM",
+   "title": "Senior Data Scientist – AI, GDS & Multi-Cloud (AWS & Azure) - Public Sector",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/senior-data-scientist-%E2%80%93-ai-gds-multi-cloud-aws-azure-public-sector-at-ibm-4495411413",
+   "comp": ""
+  },
+  {
+   "company": "IBM",
+   "title": "Senior Data Scientist – Generative AI & AWS - Public Sector",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/senior-data-scientist-%E2%80%93-generative-ai-aws-public-sector-at-ibm-4495407565",
+   "comp": ""
+  },
+  {
+   "company": "Infact",
+   "title": "Data Scientist – Credit Risk & AI Innovation",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-%E2%80%93-credit-risk-ai-innovation-at-infact-4499871925",
+   "comp": ""
+  },
+  {
+   "company": "QuantumBlack (McKinsey)",
+   "title": "Data Scientist - Scientific AI",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-scientific-ai-at-mckinsey-company-4501066579",
+   "comp": ""
+  },
+  {
+   "company": "Midland Credit Management (Encore Capital)",
+   "title": "Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-at-midland-credit-management-4502954688",
+   "comp": ""
+  },
+  {
+   "company": "PEI Group",
+   "title": "Principal Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/principal-data-scientist-at-pei-4496767205",
+   "comp": ""
+  },
+  {
+   "company": "Triad Group",
+   "title": "Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-at-triad-group-plc-4498212094",
+   "comp": ""
+  },
+  {
+   "company": "UK Home Office",
+   "title": "Senior Data Scientist",
+   "location": "Croydon (London)",
+   "url": "https://uk.linkedin.com/jobs/view/senior-data-scientist-at-uk-home-office-4503173976",
+   "comp": ""
+  },
+  {
+   "company": "UST",
+   "title": "Decision Scientist – Causal AI & Decision Intelligence (Specialist II - Data Science)",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/decision-scientist-%E2%80%93-causal-ai-decision-intelligence-specialist-ii-data-science-at-ust-4499100011",
+   "comp": ""
+  },
+  {
+   "company": "VOIS (Vodafone)",
+   "title": "Lead Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/lead-data-scientist-at-vois-4496898967",
+   "comp": ""
+  },
+  {
+   "company": "Valcon",
+   "title": "Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-at-valcon-4502881031",
+   "comp": ""
+  },
+  {
+   "company": "Clariti AI",
+   "title": "Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-at-clariti-ai-4505988160",
+   "comp": ""
+  },
+  {
+   "company": "CrossTech",
+   "title": "Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/data-scientist-at-crosstech-4504974944",
+   "comp": ""
+  },
+  {
+   "company": "Centellic",
+   "title": "Senior Data Scientist",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/senior-data-scientist-at-centellic-4500263667",
+   "comp": ""
+  },
+  {
+   "company": "Perrigo",
+   "title": "Senior Data Scientist, Integrated Business Planning",
+   "location": "London",
+   "url": "https://uk.linkedin.com/jobs/view/senior-data-scientist-integrated-business-planning-at-perrigo-company-plc-4492646915",
+   "comp": ""
   }
  ]
 }

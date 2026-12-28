@@ -92,7 +92,10 @@
   "wheely",
   "winton",
   "wise",
-  "wppmedia"
+  "wppmedia",
+  "amplitude",
+  "deepmind",
+  "elasticsearch"
  ],
  "ashby": [
   "Abound",
@@ -153,7 +156,8 @@
   "xyz-reality",
   "zable",
   "zego",
-  "zilch"
+  "zilch",
+  "hopper"
  ],
  "lever": [
   "analyticpartners",
@@ -273,7 +277,8 @@
   "Fractal": "https://fractal.wd1.myworkdayjobs.com/wday/cxs/fractal/Careers/jobs",
   "Visa": "https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs",
   "Depop": "https://etsy.wd5.myworkdayjobs.com/wday/cxs/etsy/Depop_Careers/jobs",
-  "State Street": "https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs"
+  "State Street": "https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
+  "The Francis Crick Institute": "https://crick.wd3.myworkdayjobs.com/wday/cxs/crick/External/jobs"
  },
  "recruiters_exclude": [
   "jobgether",
@@ -462,7 +467,9 @@
   "centellic": "Centellic",
   "energyaspects": "Energy Aspects",
   "financialtimes33": "Financial Times",
-  "sensor-tower": "Sensor Tower"
+  "sensor-tower": "Sensor Tower",
+  "boltinsight": "Bolt Insight",
+  "hopper": "Hopper"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
@@ -525,7 +532,8 @@
   "tailscom",
   "volter-demo",
   "optimapartners",
-  "centellic"
+  "centellic",
+  "boltinsight"
  ],
  "oraclehcm": {
   "_doc": "Oracle HCM Cloud career sites: host + siteNumber; refresh_roles.py queries the public recruitingCEJobRequisitions finder (keyword, paged).",
