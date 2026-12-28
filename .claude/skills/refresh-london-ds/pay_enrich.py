@@ -20,6 +20,20 @@ def get(u,t=25):
     except urllib.error.HTTPError as e: return e.code,""
     except Exception as e: return -1,type(e).__name__
 def strip(h): return html.unescape(re.sub(r"<[^>]+>"," ",h or ""))
+DESC_BLOCKS=[r'class="show-more-less-html__markup[^"]*"[^>]*>(.*?)</div>',      # LinkedIn guest job page
+             r'<section[^>]*class="[^"]*description[^"]*"[^>]*>(.*?)</section>',
+             r'<div[^>]*(?:id|class)="[^"]*(?:job-?description|jobDescription|description__text|posting-description|job__description)[^"]*"[^>]*>(.*?)</div>\s*</div>',
+             r'<article[^>]*>(.*?)</article>']
+TAIL=re.compile(r"(Similar jobs|Similar Jobs|People also viewed|Referrals increase your chances|Looking for a job\?|Related jobs|Other jobs at)",re.I)
+def body_text(h):
+    """The posting's own description only. A full-page strip picks up the page's 'similar jobs' sidebar — a
+    LinkedIn page for an LSEG Director post read 'Up to £400k' off a Saragossa Head-of-AI card that way (28 Dec 2026).
+    Prefer a known description container; else cut the page text at the first sidebar marker."""
+    for pat in DESC_BLOCKS:
+        m=re.search(pat,h or "",re.S|re.I)
+        if m and len(strip(m.group(1)).strip())>200: return strip(m.group(1))
+    t=strip(h); m=TAIL.search(t)
+    return t[:m.start()] if m else t
 NUM=r"(\d{2,3})(?:[,.](\d{3}))?\s?(k|K)?"
 def tok(n,th,k):
     v=int(n+(th or ""))
@@ -106,7 +120,7 @@ for r in rows:
                 found=extract(txt)
         else:
             s,b=get(u,35)
-            if s==200: found=extract(strip(b))
+            if s==200: found=extract(body_text(b))
     except Exception as e: pass
     if found:
         lo,hi,how=found; hits+=1
