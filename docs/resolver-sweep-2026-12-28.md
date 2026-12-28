@@ -51,7 +51,7 @@ Brave queries `"<employer>" "data scientist" London (site:… all eleven ATS hos
 - aliases: "LexisNexis Risk Solutions" → RELX and "Cirium" → RELX (both hire through the `relx` Workday site already registered; the RiskSolutions sub-site is a subset of it); "Amazon Science" → Amazon (amazon.jobs handler).
 - Centellic resolves to `lbresearch.pinpointhq.com`, which currently lists 0 postings — not registered; its Senior DS post was added as a manual post instead.
 
-## Manual posts: +28 added, 2 removed (data/manual_posts.json, 46 total)
+## Manual posts: +29 added, 2 removed (data/manual_posts.json, 47 total)
 Every URL was fetched and its `<title>` names the role and a London location (Croydon for the Home Office post). Employers with no public ATS board:
 AXA Group Operations (Data Scientist Expert) · BAE Systems Digital Intelligence (Data Scientist; NSL- Data Scientist) · Compare the Market (Senior DS) · Defra (SEO Spatial DS) · Dunelm (DS; Senior DS Pricing) · Goldman Sachs (Real Estate Data Science, VP) · IBM ×3 (eDV DS; Senior DS GDS & Multi-Cloud; Senior DS GenAI & AWS) · Infact (DS – Credit Risk) · QuantumBlack/McKinsey (DS – Scientific AI; DS – QuantumBlack, both new LinkedIn IDs) · Meta (DS Product Analytics; DS Analytics Technical Leadership) · Midland Credit Management (DS) · PEI Group (Principal DS) · Perrigo (Senior DS, IBP) · Slalom (Applied AI DS – Senior Consultant) · Triad Group (DS) · UK Home Office (Senior DS, Croydon) · UST (Decision Scientist) · VOIS/Vodafone (Lead DS) · Valcon (DS) · Zepz (Senior DS) · Clariti AI (DS) · CrossTech (DS) · Centellic (Senior DS).
 Removed: the two QuantumBlack/McKinsey LinkedIn posts from October (IDs 4417348103, 4318542313) now return 404; replaced by the live reposts above.
