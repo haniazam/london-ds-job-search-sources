@@ -17,6 +17,7 @@
   "catonetworks",
   "clearscoretechnologylimited",
   "cleo",
+  "cloudbeds",
   "cloudflare",
   "coalition",
   "coinbase",
@@ -34,6 +35,7 @@
   "engineersgate",
   "exoduspoint",
   "figma",
+  "financialtimes33",
   "flowtraders",
   "focalsystems",
   "fosphamarketing",
@@ -56,6 +58,7 @@
   "ocadogroup",
   "onrunning",
   "optiver",
+  "payuk",
   "physicsx",
   "pinterest",
   "polyai",
@@ -82,18 +85,19 @@
   "typeform",
   "unity3d",
   "valtech",
+  "via",
   "virtu",
   "wehrtyou",
   "wheely",
   "winton",
   "wise",
-  "wppmedia",
-  "via",
-  "payuk"
+  "wppmedia"
  ],
  "ashby": [
   "Abound",
+  "airwallex",
   "arq",
+  "beamery",
   "bolt",
   "carwow",
   "chainalysis-careers",
@@ -103,8 +107,12 @@
   "deel",
   "elevenlabs",
   "faculty",
+  "fleek",
+  "flock",
   "gradient-labs",
+  "hawk",
   "hims-and-hers",
+  "hopper",
   "iwoca.co.uk",
   "jack-jill-external-ats",
   "junior",
@@ -114,6 +122,8 @@
   "loveholidays",
   "marshmallow",
   "moneybox",
+  "moss",
+  "mubi",
   "multiverse",
   "neko-health",
   "omaze",
@@ -125,8 +135,10 @@
   "ramp",
   "relay",
   "render",
+  "sensor-tower",
   "socure",
   "synthesia",
+  "teya",
   "trainline",
   "twelve",
   "voleon",
@@ -134,11 +146,7 @@
   "wayve",
   "xyz-reality",
   "zego",
-  "zilch",
-  "beamery",
-  "teya",
-  "moss",
-  "airwallex"
+  "zilch"
  ],
  "lever": [
   "analyticpartners",
@@ -165,6 +173,7 @@
   "homeprotect",
   "hometrack",
   "humara-2",
+  "infosys-consulting-europe",
   "minderacraft",
   "motabilityfoundation",
   "oritain",
@@ -174,8 +183,7 @@
   "resultance",
   "uncapped",
   "vortexa",
-  "warden-ai",
-  "infosys-consulting-europe"
+  "warden-ai"
  ],
  "smartrecruiters": [
   "Checkoutcom1",
@@ -183,28 +191,31 @@
   "Deloitte6",
   "GenomicsEngland",
   "IQVIA",
+  "NBCUniversal3",
   "PublicisGroupe",
   "ReedBusinessInformationLimited",
+  "SyngentaGroup",
   "Talan",
   "Trainline",
   "asos",
-  "wise",
+  "entain",
   "qima",
-  "SyngentaGroup"
+  "wise"
  ],
  "pinpoint": [
   "accenture",
   "alcumus",
   "cfc",
   "convexin",
+  "dogstrust",
+  "energyaspects",
   "field",
   "kharon",
   "made-tech",
   "oxfordeconomics",
   "stint",
   "surgohealth",
-  "systematica",
-  "dogstrust"
+  "systematica"
  ],
  "recruitee": [
   "cityscience"
@@ -237,7 +248,11 @@
   "Citi": "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
   "Barclays": "https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs",
   "Roche": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs",
-  "AIG": "https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/aig/jobs"
+  "AIG": "https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/aig/jobs",
+  "Cisco": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs",
+  "Fractal": "https://fractal.wd1.myworkdayjobs.com/wday/cxs/fractal/Careers/jobs",
+  "State Street": "https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
+  "The Francis Crick Institute": "https://crick.wd3.myworkdayjobs.com/wday/cxs/crick/External/jobs"
  },
  "recruiters_exclude": [
   "jobgether",
@@ -381,7 +396,22 @@
   "axle-energy": "Axle Energy",
   "SyngentaGroup": "Syngenta",
   "dogstrust": "Dogs Trust",
-  "payuk": "Pay.UK"
+  "payuk": "Pay.UK",
+  "argusmedia": "Argus Media",
+  "optimapartners": "Optima Partners",
+  "boltinsight": "Bolt Insight",
+  "tailscom": "Tails.com",
+  "cloudbeds": "Cloudbeds",
+  "entain": "Entain",
+  "NBCUniversal3": "NBCUniversal",
+  "fleek": "Fleek",
+  "flock": "Flock",
+  "mubi": "MUBI",
+  "hawk": "Hawk",
+  "hopper": "Hopper",
+  "sensor-tower": "Sensor Tower",
+  "energyaspects": "Energy Aspects",
+  "financialtimes33": "Financial Times"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
@@ -413,11 +443,18 @@
   "JPMorgan Chase & Co.": "JPMorgan Chase",
   "BNY Mellon": "BNY",
   "Fitch Solutions": "Fitch Group",
-  "Fitch Ratings": "Fitch Group"
+  "Fitch Ratings": "Fitch Group",
+  "LexisNexis Risk Solutions": "RELX",
+  "Cirium": "RELX",
+  "Amazon Science": "Amazon"
  },
  "teamtailor": [
+  "argusmedia",
   "bluelightcard",
+  "boltinsight",
   "mypos",
+  "optimapartners",
+  "tailscom",
   "yonder"
  ],
  "oraclehcm": {
@@ -429,6 +466,10 @@
   "BNY": {
    "host": "eofe.fa.us2.oraclecloud.com",
    "site": "CX_1001"
+  },
+  "Sainsbury's": {
+   "host": "hdhe.fa.em3.oraclecloud.com",
+   "site": "CX"
   }
  },
  "successfactors": {
