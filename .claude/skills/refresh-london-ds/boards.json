@@ -175,6 +175,7 @@
   "abtrace",
   "adzact",
   "agility",
+  "carnallfarrar",
   "clarity-ai",
   "day30",
   "flinks",
@@ -186,15 +187,15 @@
   "motabilityfoundation",
   "oritain",
   "our-future-health",
+  "prevail",
   "primait",
   "productmadness",
+  "qureight",
   "resultance",
   "ripjar",
   "uncapped",
   "vortexa",
-  "warden-ai",
-  "prevail",
-  "carnallfarrar"
+  "warden-ai"
  ],
  "smartrecruiters": [
   "Checkoutcom1",
@@ -466,7 +467,8 @@
   "financialtimes33": "Financial Times",
   "sensor-tower": "Sensor Tower",
   "boltinsight": "Bolt Insight",
-  "hopper": "Hopper"
+  "hopper": "Hopper",
+  "qureight": "Qureight"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
