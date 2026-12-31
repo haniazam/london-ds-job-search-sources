@@ -41,7 +41,7 @@ with open(SRC, newline="", encoding="utf-8") as f:
         if not url.startswith("http"): continue
         if (r.get("Role Type") or classify(r["Role"])) != "Standard DS": continue   # older CSVs lack the column
         if EXCLUDE.search(r["Role"]): continue                                       # scope rule (FTC, fractional, intern…)
-        if not london_ok(r.get("Location", "")): continue                              # a non-London UK city on its own is out
+        if not london_ok(r.get("Location", ""), r.get("Role", "")): continue                              # a non-London UK city on its own is out
         r["Location"] = norm_loc(r.get("Location", "")); ver = 0 if (r.get("Status") or "Active").startswith("Unverified") else 1
         title = r["Role"].strip(); lv = "Senior+" if SEN.search(title) else "Regular/Mid"; lo, hi, prov = comp_parse(r.get("Approx London TC", ""))
         loc = loctype(r.get("Location", "")); brief = lv == "Senior+" and bool(BRIEF.search(title))
