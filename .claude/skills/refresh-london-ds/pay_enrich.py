@@ -20,6 +20,20 @@ def get(u,t=25):
     except urllib.error.HTTPError as e: return e.code,""
     except Exception as e: return -1,type(e).__name__
 def strip(h): return html.unescape(re.sub(r"<[^>]+>"," ",h or ""))
+DESC_BLOCKS=[r'class="show-more-less-html__markup[^"]*"[^>]*>(.*?)</div>',      # LinkedIn guest job page
+             r'<section[^>]*class="[^"]*description[^"]*"[^>]*>(.*?)</section>',
+             r'<div[^>]*(?:id|class)="[^"]*(?:job-?description|jobDescription|description__text|posting-description|job__description)[^"]*"[^>]*>(.*?)</div>\s*</div>',
+             r'<article[^>]*>(.*?)</article>']
+TAIL=re.compile(r"(Similar jobs|Similar Jobs|People also viewed|Referrals increase your chances|Looking for a job\?|Related jobs|Other jobs at)",re.I)
+def body_text(h):
+    """The posting's own description only. A full-page strip picks up the page's 'similar jobs' sidebar — a
+    LinkedIn page for an LSEG Director post read 'Up to £400k' off a Saragossa Head-of-AI card that way (28 Dec 2026).
+    Prefer a known description container; else cut the page text at the first sidebar marker."""
+    for pat in DESC_BLOCKS:
+        m=re.search(pat,h or "",re.S|re.I)
+        if m and len(strip(m.group(1)).strip())>200: return strip(m.group(1))
+    t=strip(h); m=TAIL.search(t)
+    return t[:m.start()] if m else t
 NUM=r"(\d{2,3})(?:[,.](\d{3}))?\s?(k|K)?"
 def tok(n,th,k):
     v=int(n+(th or ""))
@@ -106,7 +120,7 @@ for r in rows:
                 found=extract(txt)
         else:
             s,b=get(u,35)
-            if s==200: found=extract(strip(b))
+            if s==200: found=extract(body_text(b))
     except Exception as e: pass
     if found:
         lo,hi,how=found; hits+=1
@@ -154,13 +168,17 @@ with open(OUT,"w",newline="",encoding="utf-8") as f:
             v=(p2.get("lo") or p2.get("hi"))//1000; comp=(f"up to £{v}k" if "up to" in p2.get("how","") else f"from £{v}k")+" (posted)"
         if not comp:                                                   # hand-added posts carry their own sourced figure
             mc=MANUAL_COMP.get(r["_rec"].get("Apply URL (unique active post)","").split("?")[0])
-            if mc: comp=mc if "(" in mc else mc+" (sourced)"
+            # a manual figure counts as sourced only when it names its source; a bare "(est.)" guess falls through to the market band
+            if mc and re.search(r"\((posted|sourced|market est\.)",mc): comp=mc
+            elif mc and re.search(r"\(([^)]*)\)",mc) and not re.fullmatch(r".*\(\s*est\.?\s*\)",mc): comp=re.sub(r"\(",r"(sourced: ",mc,count=1)
+            elif mc and "(" not in mc: comp=mc+" (sourced)"
         if not comp:
             for o in OVR:
                 if o["company"].lower()==r["company"].lower() and re.search(o["title_regex"],r["title"]):
-                    if o.get("lo") and o.get("hi"): comp=f"£{o['lo']}k–£{o['hi']}k ({o['label']})"
-                    elif o.get("lo"): comp=f"~£{o['lo']}k+ ({o['label']})"
-                    else: comp=f"up to £{o['hi']}k ({o['label']})"
+                    lab=o["label"] if re.match(r"(posted|sourced|market est\.)",o["label"]) else "sourced: "+o["label"]   # the tier label is the point
+                    if o.get("lo") and o.get("hi"): comp=f"£{o['lo']}k–£{o['hi']}k ({lab})"
+                    elif o.get("lo"): comp=f"~£{o['lo']}k+ ({lab})"
+                    else: comp=f"up to £{o['hi']}k ({lab})"
                     break
         if not comp:
             k=band_key(r["title"]); med=(bands.get(k) or {}).get("median") or FALLBACK[k]
