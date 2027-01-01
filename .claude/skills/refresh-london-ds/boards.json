@@ -169,7 +169,8 @@
   "synmax",
   "traackr",
   "woven-by-toyota",
-  "zopa"
+  "zopa",
+  "ekimetrics"
  ],
  "workable": [
   "abtrace",
@@ -468,7 +469,8 @@
   "sensor-tower": "Sensor Tower",
   "boltinsight": "Bolt Insight",
   "hopper": "Hopper",
-  "qureight": "Qureight"
+  "qureight": "Qureight",
+  "ekimetrics": "Ekimetrics"
  },
  "employer_sites": {
   "_doc": "Employer-hosted career sites with no public ATS API; verify by GET + <title> (dead posts return 200 with a generic title). Harvest new post URLs from the radar / site-scoped searches.",
